@@ -1,74 +1,140 @@
-My Poetry
-My Poetry is a native iOS poetry-writing and reading app built with SwiftUI. It gives writers a calm space to capture ideas, develop poems, organize finished work, explore poetry, and learn through short interactive activities.
-Features
-Write and edit
-- Create poems and continue working on saved drafts.
-- Format writing with font styles, text size, alignment, line spacing, and text colour.
-- Look up word meanings, rhymes, and similar words with the Poet tools.
+# My Poetry
+
+**My Poetry** is a native iOS poetry-writing and reading application built using **SwiftUI**. It provides writers with a creative space to capture inspiration, write and edit poems, organize their work, explore poetry, and improve their writing skills through interactive learning activities.
+
+## Features
+
+### Write and Edit
+- Create new poems and continue working on saved drafts.
+- Customize font styles, text size, alignment, line spacing, and text colour.
+- Look up word meanings, rhymes, and similar words using Poet tools.
 - Explore writing prompts and next-line suggestions.
-- Save poems into collections and keep track of different versions.
-Capture everyday inspiration
+- Save poems into collections and maintain different versions.
+
+### Capture Everyday Inspiration
 - Save quick thoughts as Instants.
 - Capture text, photos, and voice notes.
-- Turn writing into shareable poem cards using available templates.
-Organize your writing
+- Convert writing into shareable poetry cards using available templates.
+
+### Organize Your Writing
 - Browse poems from the home screen and recent-work section.
-- Group poems into custom collections.
-- Revisit drafts, versions, and finished poems.
-- Keep a personal collection of saved words.
-Explore and learn
+- Create custom collections to organize poems.
+- Revisit drafts, versions, and completed poems.
+- Maintain a personal collection of saved words.
+
+### Explore and Learn
 - Browse the Explore feed and read poems.
-- Visit reader and profile screens.
-- Choose from the app's visual themes.
-- Practice poetry-related skills with quizzes, games, badges, and learning activities.
-Tech stack
-- Language: Swift
-- UI: SwiftUI
-- IDE: Xcode
-- Minimum deployment target: iOS 17.0
-- Data: Codable JSON models and local device storage
-- Bundled content: JSON resources and an asset catalogue
-Getting started
-Requirements
-- macOS with a compatible version of Xcode
-- Xcode project support for the project's Swift and iOS settings
-- iOS 17.0 or later (simulator or physical iPhone)
-Run the app
-1. Download and extract this repository/project.
-2. Open MyPoetry.xcodeproj in Xcode.
-3. Select the MyPoetry app target.
-4. Under Signing & Capabilities, select your Apple Developer team. If needed, set a unique Bundle Identifier.
-5. Choose an iOS 17+ iPhone simulator or connect a compatible iPhone.
-6. Build and run using Product → Run or press ⌘R.
-Project structure
+- Access reader and profile screens.
+- Customize the app with different visual themes.
+- Practice poetry-related skills through quizzes, games, badges, and interactive learning activities.
+
+## Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Swift | Programming Language |
+| SwiftUI | User Interface Development |
+| Xcode | Development Environment |
+| Codable | JSON Data Handling |
+| UserDefaults | Local Preferences and Storage |
+| Datamuse API | Rhymes and Similar Words |
+| Dictionary API | Word Definitions |
+| AVFoundation / Speech | Read-Aloud Functionality |
+| iOS 17+ | Minimum Deployment Target |
+
+## Getting Started
+
+### Requirements
+
+- macOS with a compatible version of Xcode.
+- iOS 17.0 or later.
+- An iPhone simulator or a physical iPhone.
+- Apple Developer account/team for device signing, if required.
+
+### Installation
+
+1. Clone or download this repository.
+2. Extract the downloaded project.
+3. Open `MyPoetry.xcodeproj` in Xcode.
+4. Select the MyPoetry app target.
+5. Go to Signing & Capabilities and select your Apple Developer team. Set a unique Bundle Identifier if required.
+6. Choose an iOS 17+ simulator or connect your iPhone.
+7. Build and run the application using `Product → Run` or press `⌘ + R`.
+
+## Project Structure
+
+```text
 MyPoetry/
+│
 ├── MyPoetry.xcodeproj/
+│
 └── MyPoetry/
-    ├── App/            # App entry point, root view, routing and navigation
-    ├── Assets.xcassets/# Images, illustrations and other visual assets
-    ├── Collections/    # Collection shelves, poem books and versions
-    ├── Components/     # Reusable UI components
-    ├── Editor/         # Writing editor, capture sheets and poem cards
-    ├── Explore/        # Poetry feed, reader and profile screens
-    ├── Home/           # Home screen and recent-poem cards
-    ├── Learn/           # Learning screens, quizzes and games
-    ├── Model/           # App models and data stores
-    ├── Resources/       # Bundled JSON data and fonts
-    └── Theme/           # Themes, typography and styling
-Data and implementation notes
-- Poems, drafts, collections, saved words, and related writing state are persisted locally on the device.
-- The app loads bundled sample content when no saved app state is available.
-- The selected theme is stored using UserDefaults.
-- Poet word tools use the Datamuse API for rhymes/similar words and dictionaryapi.dev for definitions. Internet access is needed for live lookups; a small built-in rhyme list is available as a fallback.
-- AI-labelled writing suggestions currently use predefined prototype suggestions; they do not make a live AI service request.
-- The read-aloud feature uses the iPhone's built-in speech synthesis.
-- Deleting the app from a simulator/device removes its locally stored app data. On a fresh launch, bundled sample content is loaded again.
-Team C
-Role	Name
-SPOC	Udita Rawat
-Team Member	Ambika Bisht
-Team Member	Bhumika Bhatt
-Team Member	Disha Jha
-Notes
-This project is an iOS SwiftUI application. It is not a web app and should be opened and run through Xcode.
-Made with SwiftUI for the love of poetry.
+    │
+    ├── App/
+    │   └── App entry point and navigation
+    │
+    ├── Assets.xcassets/
+    │   └── Images and visual assets
+    │
+    ├── Collections/
+    │   └── Poetry collections and versions
+    │
+    ├── Components/
+    │   └── Reusable UI components
+    │
+    ├── Editor/
+    │   └── Poetry editor and writing tools
+    │
+    ├── Explore/
+    │   └── Explore feed, reader and profile
+    │
+    ├── Home/
+    │   └── Home screen and recent poems
+    │
+    ├── Learn/
+    │   └── Learning activities, quizzes and games
+    │
+    ├── Model/
+    │   └── Data models and app storage
+    │
+    ├── Resources/
+    │   └── JSON data and fonts
+    │
+    └── Theme/
+        └── Themes, typography and styling
+```
+
+## Data and Implementation Details
+
+- Poems, drafts, collections, saved words, and related writing data are stored locally on the device.
+- Bundled sample content is loaded when no saved application state is available.
+- The selected visual theme is stored using UserDefaults.
+- Poet word tools use the Datamuse API for rhymes and similar words.
+- Word definitions are retrieved using dictionaryapi.dev.
+- A built-in rhyme list provides fallback suggestions.
+- AI-labelled writing suggestions currently use predefined prototype suggestions and do not make live AI service requests.
+- The read-aloud functionality uses the iPhone's built-in speech synthesis.
+- Removing the application from a device or simulator also removes its locally stored application data.
+
+## Team C
+
+| Role | Name |
+|---|---|
+| SPOC | Udita Rawat |
+| Team Member | Ambika Bisht |
+| Team Member | Bhumika Bhatt |
+| Team Member | Disha Jha |
+
+## Project Information
+
+- **Project Name:** My Poetry
+- **Platform:** iOS
+- **Category:** Poetry and Creative Writing
+- **Development Framework:** SwiftUI
+- **Deployment Target:** iOS 17.0+
+
+---
+
+<p align="center">
+  Made with SwiftUI for the love of poetry.
+</p>
