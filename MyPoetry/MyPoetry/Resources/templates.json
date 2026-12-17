@@ -1,0 +1,533 @@
+[
+ {
+  "n": "Golden Hour",
+  "cat": "Scenes",
+  "scene": "dusk",
+  "a": "#5A2E4E",
+  "b": "#F59E5B",
+  "fg": "#FFFFFF",
+  "art": null
+ },
+ {
+  "n": "Midnight",
+  "cat": "Scenes",
+  "scene": "night",
+  "a": "#0B1224",
+  "b": "#2C4168",
+  "fg": "#FFFFFF",
+  "art": null
+ },
+ {
+  "n": "Rose",
+  "cat": "Scenes",
+  "scene": "rose",
+  "a": "#3B2030",
+  "b": "#E0AA9E",
+  "fg": "#FFFFFF",
+  "art": null
+ },
+ {
+  "n": "Sea",
+  "cat": "Scenes",
+  "scene": "sea",
+  "a": "#102A40",
+  "b": "#BCD3CC",
+  "fg": "#FFFFFF",
+  "art": null
+ },
+ {
+  "n": "Forest",
+  "cat": "Scenes",
+  "scene": "leaf",
+  "a": "#1C3326",
+  "b": "#A6C089",
+  "fg": "#FFFFFF",
+  "art": null
+ },
+ {
+  "n": "Rain",
+  "cat": "Scenes",
+  "scene": "rain",
+  "a": "#1F2B3A",
+  "b": "#56617A",
+  "fg": "#FFFFFF",
+  "art": null
+ },
+ {
+  "n": "Paper Boats",
+  "cat": "Scenes",
+  "scene": "boats",
+  "a": "#2B2340",
+  "b": "#8E5A6A",
+  "fg": "#FFFFFF",
+  "art": null
+ },
+ {
+  "n": "Hills at Dawn",
+  "cat": "Scenes",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#4A2338",
+  "art": "hills",
+  "image": "tpl_hills"
+ },
+ {
+  "n": "Deodar Fog",
+  "cat": "Scenes",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#1F2E35",
+  "art": "deodar",
+  "image": "tpl_deodar"
+ },
+ {
+  "n": "Moonrise",
+  "cat": "Scenes",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#F3EBDD",
+  "art": "moonrise",
+  "image": "tpl_moonrise"
+ },
+ {
+  "n": "Dunes",
+  "cat": "Scenes",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#4A2E1C",
+  "art": "dunes",
+  "image": "tpl_dunes"
+ },
+ {
+  "n": "Monsoon",
+  "cat": "Scenes",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#FFFFFF",
+  "art": "monsoon",
+  "image": "tpl_monsoon"
+ },
+ {
+  "n": "Aurora",
+  "cat": "Scenes",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#EFFFF8",
+  "art": "aurora",
+  "image": "tpl_aurora"
+ },
+ {
+  "n": "Paper",
+  "cat": "Paper & Ink",
+  "scene": null,
+  "a": "#FFFFFF",
+  "b": "#F5EFE6",
+  "fg": "#1C1C1E",
+  "art": "paper",
+  "image": "tpl_paper"
+ },
+ {
+  "n": "Notebook",
+  "cat": "Paper & Ink",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#22314F",
+  "art": "notebook",
+  "image": "tpl_notebook"
+ },
+ {
+  "n": "Old Letter",
+  "cat": "Paper & Ink",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#3B2A18",
+  "art": "letter",
+  "image": "tpl_letter"
+ },
+ {
+  "n": "Kraft",
+  "cat": "Paper & Ink",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#2B1D12",
+  "art": "kraft",
+  "image": "tpl_kraft"
+ },
+ {
+  "n": "Diary Dots",
+  "cat": "Paper & Ink",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#2B2320",
+  "art": "dots",
+  "image": "tpl_dots"
+ },
+ {
+  "n": "Typewriter",
+  "cat": "Paper & Ink",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#2E2A25",
+  "art": "typewriter",
+  "image": "tpl_typewriter"
+ },
+ {
+  "n": "Ink & Gold",
+  "cat": "Paper & Ink",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#F3E7CF",
+  "art": "inkgold",
+  "image": "tpl_inkgold"
+ },
+ {
+  "n": "Indigo Letter",
+  "cat": "Paper & Ink",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#F4F1E8",
+  "art": "indigo",
+  "image": "tpl_indigo"
+ },
+ {
+  "n": "Starfield",
+  "cat": "Night Sky",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#FFFFFF",
+  "art": "starfield",
+  "image": "tpl_starfield"
+ },
+ {
+  "n": "Crescent",
+  "cat": "Night Sky",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#FFFFFF",
+  "art": "crescent",
+  "image": "tpl_crescent"
+ },
+ {
+  "n": "Milky Way",
+  "cat": "Night Sky",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#FFFFFF",
+  "art": "milky",
+  "image": "tpl_milky"
+ },
+ {
+  "n": "Twilight",
+  "cat": "Night Sky",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#FFFFFF",
+  "art": "twilight",
+  "image": "tpl_twilight"
+ },
+ {
+  "n": "Cloud Nine",
+  "cat": "Night Sky",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#2E3A55",
+  "art": "clouds",
+  "image": "tpl_clouds"
+ },
+ {
+  "n": "Falling Petals",
+  "cat": "Botanical",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#5A2E3A",
+  "art": "petals",
+  "image": "tpl_petals"
+ },
+ {
+  "n": "Lotus Pond",
+  "cat": "Botanical",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#F1FAF6",
+  "art": "lotus",
+  "image": "tpl_lotus"
+ },
+ {
+  "n": "Leaf Corner",
+  "cat": "Botanical",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#24331F",
+  "art": "leaves",
+  "image": "tpl_leaves"
+ },
+ {
+  "n": "Blossom",
+  "cat": "Botanical",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#3A2A2A",
+  "art": "branch",
+  "image": "tpl_branch"
+ },
+ {
+  "n": "Fern",
+  "cat": "Botanical",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#EAF3E0",
+  "art": "fern",
+  "image": "tpl_fern"
+ },
+ {
+  "n": "Marigold",
+  "cat": "Desi",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#5A2A08",
+  "art": "marigold",
+  "image": "tpl_marigold"
+ },
+ {
+  "n": "Diya",
+  "cat": "Desi",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#FCE7C5",
+  "art": "diya",
+  "image": "tpl_diya"
+ },
+ {
+  "n": "Mandala",
+  "cat": "Desi",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#3B2418",
+  "art": "mandala",
+  "image": "tpl_mandala"
+ },
+ {
+  "n": "Jharokha",
+  "cat": "Desi",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#3B2418",
+  "art": "jharokha",
+  "image": "tpl_jharokha"
+ },
+ {
+  "n": "Chai",
+  "cat": "Desi",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#3B2418",
+  "art": "chai",
+  "image": "tpl_chai"
+ },
+ {
+  "n": "Patang",
+  "cat": "Desi",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#1E3550",
+  "art": "kites",
+  "image": "tpl_kites"
+ },
+ {
+  "n": "Arch",
+  "cat": "Minimal",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#3B2418",
+  "art": "arch",
+  "image": "tpl_arch"
+ },
+ {
+  "n": "Sun Circle",
+  "cat": "Minimal",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#4A2A1A",
+  "art": "sun",
+  "image": "tpl_sun"
+ },
+ {
+  "n": "Double Frame",
+  "cat": "Minimal",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#2B2320",
+  "art": "dframe",
+  "image": "tpl_dframe"
+ },
+ {
+  "n": "Waves",
+  "cat": "Minimal",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#1F3B4D",
+  "art": "waves",
+  "image": "tpl_waves"
+ },
+ {
+  "n": "Half Moon",
+  "cat": "Minimal",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#3A2418",
+  "art": "halfmoon",
+  "image": "tpl_halfmoon"
+ },
+ {
+  "n": "Soft Stripes",
+  "cat": "Minimal",
+  "scene": null,
+  "a": null,
+  "b": null,
+  "fg": "#4A2A30",
+  "art": "stripes",
+  "image": "tpl_stripes"
+ },
+ {
+  "n": "Blush",
+  "cat": "Soft Colours",
+  "scene": null,
+  "a": "#FCE8E4",
+  "b": "#F3C1C8",
+  "fg": "#4A2230",
+  "art": null
+ },
+ {
+  "n": "Lilac",
+  "cat": "Soft Colours",
+  "scene": null,
+  "a": "#F6F2FF",
+  "b": "#DCCFF7",
+  "fg": "#2E2447",
+  "art": null
+ },
+ {
+  "n": "Sage",
+  "cat": "Soft Colours",
+  "scene": null,
+  "a": "#F1F6EE",
+  "b": "#C9DBBE",
+  "fg": "#24331F",
+  "art": null
+ },
+ {
+  "n": "Peach",
+  "cat": "Soft Colours",
+  "scene": null,
+  "a": "#FFE9D9",
+  "b": "#F7B99C",
+  "fg": "#4A2416",
+  "art": null
+ },
+ {
+  "n": "Mint",
+  "cat": "Soft Colours",
+  "scene": null,
+  "a": "#EAF7F1",
+  "b": "#B7E1CF",
+  "fg": "#1D3B30",
+  "art": null
+ },
+ {
+  "n": "Sky",
+  "cat": "Soft Colours",
+  "scene": null,
+  "a": "#E5F1FB",
+  "b": "#B5D2EE",
+  "fg": "#1E3550",
+  "art": null
+ },
+ {
+  "n": "Butter",
+  "cat": "Soft Colours",
+  "scene": null,
+  "a": "#FFF7DB",
+  "b": "#F6DF9B",
+  "fg": "#4A3A10",
+  "art": null
+ },
+ {
+  "n": "Sunset",
+  "cat": "Soft Colours",
+  "scene": null,
+  "a": "#F7A072",
+  "b": "#C0487A",
+  "fg": "#FFFFFF",
+  "art": null
+ },
+ {
+  "n": "Instant",
+  "cat": "Soft Colours",
+  "scene": null,
+  "a": "#2A1A0E",
+  "b": "#E2A33B",
+  "fg": "#FFFFFF",
+  "art": null
+ },
+ {
+  "n": "Mocha",
+  "cat": "Soft Colours",
+  "scene": null,
+  "a": "#6B4A3A",
+  "b": "#2E1E17",
+  "fg": "#F5E6D6",
+  "art": null
+ },
+ {
+  "n": "Ocean",
+  "cat": "Soft Colours",
+  "scene": null,
+  "a": "#0F2A43",
+  "b": "#2C6E8F",
+  "fg": "#EAF6FF",
+  "art": null
+ },
+ {
+  "n": "Ink",
+  "cat": "Soft Colours",
+  "scene": null,
+  "a": "#1C1C1E",
+  "b": "#3A3A3C",
+  "fg": "#F5F5F7",
+  "art": null
+ }
+]

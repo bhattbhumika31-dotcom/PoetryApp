@@ -1,0 +1,396 @@
+{
+ "SKILLS": {
+  "word": {
+   "name": "Word Cards",
+   "sub": "Words & phrases",
+   "desc": "Grow a richer vocabulary, one word at a time.",
+   "cls": "c-word",
+   "games": [
+    "upgrades",
+    "assoc"
+   ]
+  },
+  "form": {
+   "name": "Form Library",
+   "sub": "Poetic forms",
+   "desc": "Haiku, sonnet, ghazal: learn the shapes poems take.",
+   "cls": "c-form",
+   "games": [
+    "formdet",
+    "formmaster"
+   ]
+  },
+  "dev": {
+   "name": "Device Studio",
+   "sub": "Poetic devices",
+   "desc": "Spot and shape metaphor, simile and more.",
+   "cls": "c-dev",
+   "games": [
+    "poetdet",
+    "metaphor"
+   ]
+  },
+  "rhy": {
+   "name": "Rhythm & Rhyme",
+   "sub": "Rhythm & flow",
+   "desc": "Hear the beat of a line and make it land.",
+   "cls": "c-rhy",
+   "games": [
+    "rhyrepair",
+    "rhymedet"
+   ]
+  }
+ },
+ "GAMES": {
+  "upgrades": {
+   "name": "Word Upgrades",
+   "skill": "word",
+   "blurb": "Trade a plain word for a richer one.",
+   "ask": "Pick the stronger word",
+   "qs": [
+    {
+     "q": "Upgrade “very happy”",
+     "ctx": "She was ___ when the letter came.",
+     "o": [
+      "elated",
+      "tired",
+      "careful",
+      "quiet"
+     ],
+     "why": "Elated means overjoyed. One sharp word does the work of “very happy”."
+    },
+    {
+     "q": "Upgrade “very tired”",
+     "ctx": "After the climb we were ___.",
+     "o": [
+      "exhausted",
+      "awake",
+      "bored",
+      "hungry"
+     ],
+     "why": "Exhausted packs “very tired” into a single word."
+    },
+    {
+     "q": "Upgrade “very big”",
+     "ctx": "An ___ moon hung over the hills.",
+     "o": [
+      "enormous",
+      "narrow",
+      "early",
+      "gentle"
+     ],
+     "why": "Enormous is bigger and more vivid than “very big”."
+    },
+    {
+     "q": "Upgrade “walked slowly”",
+     "ctx": "He ___ down the pahadi path.",
+     "o": [
+      "ambled",
+      "sprinted",
+      "shouted",
+      "jumped"
+     ],
+     "why": "To amble is to walk at a slow, easy pace."
+    }
+   ]
+  },
+  "assoc": {
+   "name": "Word Association",
+   "skill": "word",
+   "blurb": "One word sparks the next. Follow the thread.",
+   "type": "assoc"
+  },
+  "formdet": {
+   "name": "Form Detective",
+   "skill": "form",
+   "blurb": "Read the clues, name the form.",
+   "ask": "Which form is this?",
+   "qs": [
+    {
+     "q": "3 lines. 5, 7, 5 syllables. Often a moment in nature.",
+     "o": [
+      "Haiku",
+      "Sonnet",
+      "Limerick",
+      "Ghazal"
+     ],
+     "why": "A haiku is three lines of 5, 7 and 5 syllables."
+    },
+    {
+     "q": "14 lines. Shakespeare’s end on a rhyming couplet.",
+     "o": [
+      "Sonnet",
+      "Haiku",
+      "Villanelle",
+      "Free verse"
+     ],
+     "why": "A sonnet has 14 lines; the Shakespearean kind closes with a couplet."
+    },
+    {
+     "q": "5 lines. AABBA rhyme. Usually funny.",
+     "o": [
+      "Limerick",
+      "Sonnet",
+      "Haiku",
+      "Ode"
+     ],
+     "why": "Limericks are five playful lines rhymed AABBA."
+    },
+    {
+     "q": "Couplets that end on the same refrain, the radif. A classic of Urdu poetry.",
+     "o": [
+      "Ghazal",
+      "Haiku",
+      "Limerick",
+      "Sonnet"
+     ],
+     "why": "A ghazal is built from couplets sharing a rhyme and a repeated refrain."
+    }
+   ]
+  },
+  "formmaster": {
+   "name": "Form Master",
+   "skill": "form",
+   "blurb": "Know the rules of every form.",
+   "ask": "Choose the right rule",
+   "qs": [
+    {
+     "q": "How many syllables in a haiku’s middle line?",
+     "o": [
+      "7",
+      "5",
+      "9",
+      "14"
+     ],
+     "why": "Haiku runs 5, 7, 5. The middle line is the longest."
+    },
+    {
+     "q": "How many lines in a sonnet?",
+     "o": [
+      "14",
+      "10",
+      "12",
+      "19"
+     ],
+     "why": "Every sonnet has 14 lines."
+    },
+    {
+     "q": "What is a limerick’s rhyme scheme?",
+     "o": [
+      "AABBA",
+      "ABAB",
+      "ABBA",
+      "AAAA"
+     ],
+     "why": "Lines 1, 2 and 5 rhyme; lines 3 and 4 rhyme with each other."
+    },
+    {
+     "q": "How many lines in a villanelle?",
+     "o": [
+      "19",
+      "14",
+      "16",
+      "21"
+     ],
+     "why": "A villanelle has 19 lines: five tercets and a closing quatrain."
+    }
+   ]
+  },
+  "poetdet": {
+   "name": "Poetry Detective",
+   "skill": "dev",
+   "blurb": "Find the device hiding in each line.",
+   "ask": "Name the device",
+   "qs": [
+    {
+     "q": "“The wind whispered secrets to the trees.”",
+     "o": [
+      "Personification",
+      "Simile",
+      "Alliteration",
+      "Rhyme"
+     ],
+     "why": "Wind can’t whisper. Giving it a human action is personification."
+    },
+    {
+     "q": "“Her laugh was a bell at noon.”",
+     "o": [
+      "Metaphor",
+      "Simile",
+      "Onomatopoeia",
+      "Rhyme"
+     ],
+     "why": "It says her laugh IS a bell, with no “like” or “as”. That’s a metaphor."
+    },
+    {
+     "q": "“Brave as a lion in the rain.”",
+     "o": [
+      "Simile",
+      "Metaphor",
+      "Personification",
+      "Alliteration"
+     ],
+     "why": "The comparison uses “as”, which makes it a simile."
+    },
+    {
+     "q": "“Silver seas sang softly.”",
+     "o": [
+      "Alliteration",
+      "Simile",
+      "Metaphor",
+      "Onomatopoeia"
+     ],
+     "why": "The repeated “s” sound at the start of words is alliteration."
+    }
+   ]
+  },
+  "metaphor": {
+   "name": "Metaphor Maker",
+   "skill": "dev",
+   "blurb": "Finish the line with a true metaphor.",
+   "ask": "Complete the metaphor",
+   "qs": [
+    {
+     "q": "Time is ___",
+     "o": [
+      "a thief that never knocks",
+      "like a slow river",
+      "very fast",
+      "on the clock"
+     ],
+     "why": "A metaphor says one thing IS another. “Like a slow river” is a simile."
+    },
+    {
+     "q": "My heart is ___",
+     "o": [
+      "a drum before the storm",
+      "like a drum",
+      "beating fast",
+      "tired today"
+     ],
+     "why": "“A drum before the storm” turns the heart into something new, with no “like”."
+    },
+    {
+     "q": "The city at night is ___",
+     "o": [
+      "a jar of fireflies",
+      "like a jar of fireflies",
+      "very noisy",
+      "far away"
+     ],
+     "why": "Drop the “like” and the comparison becomes a metaphor."
+    },
+    {
+     "q": "Hope is ___",
+     "o": [
+      "a window left open",
+      "like a window",
+      "important",
+      "hard to find"
+     ],
+     "why": "“A window left open” gives hope a shape you can picture."
+    }
+   ]
+  },
+  "rhyrepair": {
+   "name": "Rhythm Repair",
+   "skill": "rhy",
+   "blurb": "Mend the beat of a stumbling line.",
+   "ask": "Make the syllables fit",
+   "qs": [
+    {
+     "q": "“soft rain on ___”",
+     "ctx": "Needs 5 syllables",
+     "o": [
+      "the roof",
+      "roofs",
+      "the old roof",
+      "the rooftop tiles"
+     ],
+     "why": "soft · rain · on · the · roof = 5."
+    },
+    {
+     "q": "“morning ___”",
+     "ctx": "Needs 5 syllables",
+     "o": [
+      "light returns",
+      "light",
+      "sunlight returns home",
+      "golden sunlight returns"
+     ],
+     "why": "mor · ning · light · re · turns = 5."
+    },
+    {
+     "q": "“the river carries ___”",
+     "ctx": "Needs 7 syllables",
+     "o": [
+      "the leaves",
+      "leaves",
+      "fallen leaves",
+      "the autumn leaves"
+     ],
+     "why": "the · ri · ver · car · ries · the · leaves = 7."
+    },
+    {
+     "q": "“I wait by the ___”",
+     "ctx": "Needs 5 syllables",
+     "o": [
+      "door",
+      "window",
+      "garden gate",
+      "old wooden door"
+     ],
+     "why": "I · wait · by · the · door = 5."
+    }
+   ]
+  },
+  "rhymedet": {
+   "name": "Rhyme Detective",
+   "skill": "rhy",
+   "blurb": "Catch the word that truly rhymes.",
+   "ask": "Which word rhymes?",
+   "qs": [
+    {
+     "q": "night",
+     "o": [
+      "light",
+      "nine",
+      "nest",
+      "near"
+     ],
+     "why": "night and light share the same ending sound, “-ight”."
+    },
+    {
+     "q": "rain",
+     "o": [
+      "chain",
+      "ran",
+      "rind",
+      "rant"
+     ],
+     "why": "rain and chain both end in “-ain”."
+    },
+    {
+     "q": "moon",
+     "o": [
+      "tune",
+      "moan",
+      "mean",
+      "morn"
+     ],
+     "why": "moon and tune share the long “oon” sound."
+    },
+    {
+     "q": "heart",
+     "o": [
+      "start",
+      "hard",
+      "heat",
+      "hurt"
+     ],
+     "why": "heart and start end in the same “-art” sound."
+    }
+   ]
+  }
+ }
+}

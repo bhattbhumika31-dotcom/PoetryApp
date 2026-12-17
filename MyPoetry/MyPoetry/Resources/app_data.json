@@ -1,0 +1,1700 @@
+{
+ "poems": [
+  {
+   "id": "s0",
+   "title": "Moonlight on the River",
+   "agoH": 0.20075166666666666,
+   "lines": "The moon spills on streams,\neach ripple keeps a light,\nI walk inside dreams.\n\nThe boatman has gone home.\nHis oars lean on the wall\nlike two tired thoughts.\n\nSomewhere a dog remembers\nit is supposed to bark,\nthen forgets again.\n\nI count the lamps on the far bank,\nlose count,\nand begin again with the moon.",
+   "tag": "Nature",
+   "cols": [
+    "Nature",
+    "Reflections"
+   ],
+   "done": true,
+   "top": false,
+   "instant": false,
+   "work": 20,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s1",
+   "title": "Untitled",
+   "agoH": 0.5007516666666667,
+   "lines": "Tea, rain and a\nquiet street.\nThe kettle has said\neverything it knows.\n\nOn the balcony the chilli plant\nholds one red word\nit will not explain.\n\nA scooter passes,\nand the puddle\nrewrites the sky for a second,\nthen gives it back.\n\nI have nowhere to be.\nThe street agrees.",
+   "tag": "Reflections",
+   "cols": [
+    "Reflections",
+    "Nature"
+   ],
+   "done": false,
+   "top": false,
+   "instant": false,
+   "work": 3,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s2",
+   "title": "Chai Stall",
+   "agoH": 1.5007516666666667,
+   "lines": "Steam curls from cracked cups,\nthe stall wakes before the city does.\nBhaiya slaps the dough twice,\nas if waking it too.\n\nA schoolboy counts his coins,\nthree times, the same eleven rupees.\nThe radio argues cricket\nwith nobody.\n\nGinger, smoke,\na little sugar on the bench,\nand the sun, late again,\nleaning in to warm its hands.",
+   "tag": "Nature",
+   "cols": [
+    "Nature",
+    "Reflections"
+   ],
+   "done": false,
+   "top": false,
+   "instant": false,
+   "work": 2,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s3",
+   "title": "Rooftop Radio",
+   "agoH": 20.000751666666666,
+   "lines": "Old songs drift in with the washing,\nLata on the line between the bedsheets,\nher voice drying in the wind.\n\nMy mother hums the parts she knows\nand invents the rest,\nthe way she did with most things.\n\nPigeons applaud at the wrong moments.\nThe neighbour’s kite gets tangled\nin a love song from 1971\nand stays there, happily.\n\nBy evening the clothes are folded,\nthe radio is quiet,\nand the roof still smells of music.",
+   "tag": "Reflections",
+   "cols": [
+    "Reflections",
+    "Memories"
+   ],
+   "done": true,
+   "top": false,
+   "instant": false,
+   "work": 23,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s4",
+   "title": "Empty Terrace",
+   "agoH": 27.000751666666666,
+   "lines": "The evening sits\nwhere you once sat,\nand the chair\nlearns to forget you slowly.\n\nYour slippers are still\npointing at the sunset,\nas if you only went in\nfor a glass of water.\n\nThe tulsi has grown\npast the rim of its pot.\nI water it the way you did,\na little extra on Sundays.\n\nThe light leaves the terrace\none tile at a time,\nand I let it go\nin the order you taught me.",
+   "tag": "Love",
+   "cols": [
+    "Love",
+    "Night"
+   ],
+   "done": false,
+   "top": false,
+   "instant": false,
+   "work": 24,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s5",
+   "title": "Unsent",
+   "agoH": 75.00075166666667,
+   "lines": "I wrote your name,\nthen the rain did,\non the window, on the scooter seat,\non the back of my hand.\n\nI typed hello\nand watched it sit there,\nsmall and blinking,\na candle that couldn’t decide.\n\nThe phone grew warm.\nThe tea went cold.\nAt 1:14 I deleted the hello\nand kept the name,\nbecause the name\nwas never the problem.",
+   "tag": "Night",
+   "cols": [
+    "Night",
+    "Love"
+   ],
+   "done": false,
+   "top": false,
+   "instant": false,
+   "work": 25,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s6",
+   "title": "Platform 3",
+   "agoH": 2.0007516666666665,
+   "lines": "Train at the station,\nsteam on the glass.\nEveryone going somewhere,\nand me, holding a ticket\nI bought for no reason.",
+   "tag": "Instant",
+   "cols": [
+    "Instant",
+    "Travel"
+   ],
+   "done": false,
+   "top": false,
+   "instant": true,
+   "work": null,
+   "finalId": null,
+   "blocks": [
+    {
+     "t": "text",
+     "v": "Train at the station,\nsteam on the glass.",
+     "sec": 0
+    },
+    {
+     "t": "photo",
+     "v": "",
+     "sec": 0
+    },
+    {
+     "t": "text",
+     "v": "Everyone going somewhere,\nand me, holding a ticket\nI bought for no reason.",
+     "sec": 0
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "Evening train",
+   "agoH": 6.000751666666667,
+   "lines": "Window full of orange light.\nA stranger asleep on my shoulder.\nI didn’t move for three stations.\nthe whole carriage smells of rain and roasted peanuts",
+   "tag": "Instant",
+   "cols": [
+    "Instant",
+    "Travel"
+   ],
+   "done": false,
+   "top": false,
+   "instant": true,
+   "work": null,
+   "finalId": null,
+   "blocks": [
+    {
+     "t": "text",
+     "v": "Window full of orange light.",
+     "sec": 0
+    },
+    {
+     "t": "photo",
+     "v": "",
+     "sec": 0
+    },
+    {
+     "t": "text",
+     "v": "A stranger asleep on my shoulder.\nI didn’t move for three stations.",
+     "sec": 0
+    },
+    {
+     "t": "voice",
+     "v": "the whole carriage smells of rain and roasted peanuts",
+     "sec": 12
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "title": "Fan at 2 a.m.",
+   "agoH": 14.000751666666666,
+   "lines": "the ceiling fan keeps counting something only it understands",
+   "tag": "Instant",
+   "cols": [
+    "Instant"
+   ],
+   "done": false,
+   "top": false,
+   "instant": true,
+   "work": null,
+   "finalId": null,
+   "blocks": [
+    {
+     "t": "voice",
+     "v": "the ceiling fan keeps counting something only it understands",
+     "sec": 14
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "title": "Sankranti sky",
+   "agoH": 20.000751666666666,
+   "lines": "Photo or sketch",
+   "tag": "Instant",
+   "cols": [
+    "Instant",
+    "Memories"
+   ],
+   "done": false,
+   "top": false,
+   "instant": true,
+   "work": null,
+   "finalId": null,
+   "blocks": [
+    {
+     "t": "photo",
+     "v": "",
+     "sec": 0
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "title": "Amma’s note",
+   "agoH": 44.000751666666666,
+   "lines": "Left you rotis in the steel dabba.\nDon’t forget your umbrella.\nI love you is in there somewhere too.",
+   "tag": "Instant",
+   "cols": [
+    "Instant",
+    "Love"
+   ],
+   "done": false,
+   "top": false,
+   "instant": true,
+   "work": null,
+   "finalId": null,
+   "blocks": [
+    {
+     "t": "text",
+     "v": "Left you rotis in the steel dabba.\nDon’t forget your umbrella.\nI love you is in there somewhere too.",
+     "sec": 0
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "title": "Wet earth",
+   "agoH": 30.000751666666666,
+   "lines": "The smell of wet earth after the first rain,\nthe whole street remembering it is alive.\nlisten, the drops on the tin roof",
+   "tag": "Instant",
+   "cols": [
+    "Instant",
+    "Nature"
+   ],
+   "done": false,
+   "top": false,
+   "instant": true,
+   "work": null,
+   "finalId": null,
+   "blocks": [
+    {
+     "t": "photo",
+     "v": "",
+     "sec": 0
+    },
+    {
+     "t": "text",
+     "v": "The smell of wet earth after the first rain,\nthe whole street remembering it is alive.",
+     "sec": 0
+    },
+    {
+     "t": "voice",
+     "v": "listen, the drops on the tin roof",
+     "sec": 8
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "title": "Borrowed Sweater",
+   "agoH": 1200.0007516666667,
+   "lines": "Your sweater still keeps\nthe shape of your shoulders.\nI wear it to the window\nand let the evening fit.\n\nThe sleeves are too long,\nso my hands disappear\nthe way they used to\ninside yours at the cinema.\n\nIt smells less of you each week,\nmore of me, more of rain.\nI think that is how\nlove learns to stay:\n\nnot by holding on,\nbut by slowly\nbecoming\nthe one who wears it.",
+   "tag": "Love",
+   "cols": [
+    "Love"
+   ],
+   "done": true,
+   "top": false,
+   "instant": false,
+   "work": 32,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s13",
+   "title": "Second Cup",
+   "agoH": 1894.3259622222222,
+   "lines": "You always made two cups,\neven on the days I left early.\nOne cooled on the sill\nlike a promise kept anyway.\n\nI used to laugh at it,\nthe little waste of it,\nsugar sinking to the bottom\nof a cup no one would drink.\n\nNow I understand.\nIt was never about the tea.\nIt was a chair pulled out,\na light left on in the hall,\n\nthe way you said\nI am expecting you\nwithout once\nsaying it out loud.",
+   "tag": "Love",
+   "cols": [
+    "Love"
+   ],
+   "done": true,
+   "top": false,
+   "instant": false,
+   "work": 33,
+   "finalId": 207,
+   "blocks": []
+  },
+  {
+   "id": "s14",
+   "title": "Bus Stop, 7:40",
+   "agoH": 2600.0007516666665,
+   "lines": "We never spoke,\njust shared the same rain\nand the same late bus\nfor a whole monsoon.\n\nYou read with one earphone in.\nI counted the pages you turned,\nthe days you wore yellow,\nthe one time you smiled at your phone.\n\nIn September the route changed.\nThe shelter is still there,\nits roof still leaking\nin the same two places.\n\nSome mornings I stand\nunder the dry part\nand leave the other half\nfor you.",
+   "tag": "Love",
+   "cols": [
+    "Love",
+    "Memories"
+   ],
+   "done": true,
+   "top": false,
+   "instant": false,
+   "work": 34,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s15",
+   "title": "Your Handwriting",
+   "agoH": 4400.0007516666665,
+   "lines": "I found a list in your hand:\nmilk, bulbs, call amma.\nI keep it in my wallet\nbehind the photographs.\n\nYour a’s lean forward\nlike they are late for something.\nYour l’s never close.\nYou dotted nothing.\n\nI have read better poems,\nbut none that knew\nexactly what the house needed\nand who to ring on Sunday.\n\nSome nights I take it out\njust to read call amma\nin your voice,\nand I call mine.",
+   "tag": "Love",
+   "cols": [
+    "Love"
+   ],
+   "done": true,
+   "top": false,
+   "instant": false,
+   "work": 35,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s16",
+   "title": "Two Cups",
+   "agoH": 340.00075166666664,
+   "lines": "One tea gone cold,\none still warm,\nthe table keeps the difference.\n\nYou always left a sip at the bottom,\n“for luck,” you said,\nand I always drank it,\nfor you.\n\nNow I make two cups out of habit,\nset yours by the window\nwhere the steam can see the street.\nBy noon it is cold as a coin.\n\nI drink it anyway.\nSome luck\nis meant to be finished.",
+   "tag": "Love",
+   "cols": [
+    "Love",
+    "Memories"
+   ],
+   "done": true,
+   "top": false,
+   "instant": false,
+   "work": 36,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s17",
+   "title": "The Sky",
+   "agoH": 936.0007516666667,
+   "lines": "We counted the same stars\nfrom different rooftops,\nand called it closeness.\n\nYou in Pune, me in Dehradun,\na phone between us\nwarm as a cupped hand.\n\n“Do you see the bright one?”\n“Which?” “The one that’s blinking.”\nThey were all blinking.\nWe agreed anyway.\n\nSome nights, love is a planet\npretending to be a star,\nand two people\nchoosing the same wrong light\non purpose.",
+   "tag": "Love",
+   "cols": [
+    "Love"
+   ],
+   "done": true,
+   "top": true,
+   "instant": false,
+   "work": 37,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s18",
+   "title": "Unsent Letters",
+   "agoH": 2260.0007516666665,
+   "lines": "Ink dries on a name\nI never posted.\nThere are eleven of them now,\nin the shoebox under the bed,\neach one braver than the last\nand each one still here.\n\nIn March I wrote about mangoes.\nIn June, the rain.\nIn October I only wrote\n“are you well?”\nand filled the page with the question.\n\nSomeday I will find a post box\nhonest enough to hold them.\nUntil then they wait, like I do,\nfolded in half,\nalmost sent.",
+   "tag": "Love",
+   "cols": [
+    "Love"
+   ],
+   "done": true,
+   "top": false,
+   "instant": false,
+   "work": 38,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s19",
+   "title": "Monsoon Hours",
+   "agoH": 3190.0007516666665,
+   "lines": "Your umbrella, my shoulder,\nthe whole street shared.\nWater climbed the steps of the sweet shop\nand we climbed with it,\nlaughing, ruined, eighteen.\n\nThe jalebis went soft in their paper.\nYour dupatta wrote my name\nin blue dye on my sleeve.\nBuses passed like slow whales.\nNobody was going anywhere,\nso we didn’t either.\n\nYears later the stain is gone,\nthe shop sells phones now,\nbut every July\nthe sky opens like a door\nand I am standing in it,\nhalf dry.",
+   "tag": "Love",
+   "cols": [
+    "Love",
+    "Nature"
+   ],
+   "done": true,
+   "top": false,
+   "instant": false,
+   "work": 39,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s20",
+   "title": "Winter Pockets",
+   "agoH": 3640.0007516666665,
+   "lines": "Cold hands finding\nthe warm in yours.\nDecember in the hills,\nour breath walking ahead of us\nlike two small ghosts\nwho knew the way.\n\nYou kept a pebble in your pocket,\nsmooth as a promise,\nand pressed it into my palm\nwhenever I went quiet.\n\nI still have it.\nIt still goes warm\nif I hold it long enough,\nwhich is the only proof I need\nthat some things\nremember us back.",
+   "tag": "Love",
+   "cols": [
+    "Love"
+   ],
+   "done": true,
+   "top": false,
+   "instant": false,
+   "work": 40,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s21",
+   "title": "3 a.m. Kitchen",
+   "agoH": 4.000751666666667,
+   "lines": "The fridge hums a hymn\nonly the sleepless know,\nand I hum back.\n\nThe steel tumblers stand in a row\nlike a choir that forgot the words.\nI make toast I won’t eat.\nA moth discovers the bulb\nand believes in it completely.\n\nOutside, the watchman’s stick\ntaps the gate, once,\nasking if anyone is awake.\n\nYes, says the kettle.\nYes, I say.",
+   "tag": "Night",
+   "cols": [
+    "Night"
+   ],
+   "done": false,
+   "top": false,
+   "instant": false,
+   "work": 41,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s22",
+   "title": "Grandmother’s Tin",
+   "agoH": 46.000751666666666,
+   "lines": "Buttons, a ration card,\nher whole life\nunder one lid.\n\nA safety pin bent into a heart.\nTwo bangles, one cracked,\nthe cracked one more worn.\nA photograph of a man\nI am told was my grandfather,\nhis moustache doing most of the smiling.\n\nA recipe for gajar halwa\nwith no quantities,\nonly “enough” and “till it feels right.”\n\nI shut the tin\nand the room smells of cardamom,\nwhich is how she always\nended an argument.",
+   "tag": "Memories",
+   "cols": [
+    "Memories",
+    "Reflections"
+   ],
+   "done": true,
+   "top": false,
+   "instant": false,
+   "work": 42,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s23",
+   "title": "Mirror, Monday",
+   "agoH": 60.000751666666666,
+   "lines": "I practised being brave\nand the glass believed me.\nShoulders back. Chin up.\nA smile with almost all its teeth.\n\n“You can do this,”\nI told the girl with my face,\nand she nodded too fast,\nthe way I do\nwhen I mean maybe.\n\nThen the bus horn,\nthe bag, the keys,\nand the mirror kept\nthe braver one\nfor later.",
+   "tag": "Reflections",
+   "cols": [
+    "Reflections"
+   ],
+   "done": false,
+   "top": false,
+   "instant": false,
+   "work": 43,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s24",
+   "title": "Ganga at Dusk",
+   "agoH": 150.00075166666667,
+   "lines": "Diyas loosen from our hands\nand become the river’s,\na hundred small fires\nlearning to swim.\n\nThe bells on the ghats ring\nas if the sky\nmight forget to come down.\nA boy sells marigolds\nby the kilo and the prayer.\n\nAn old woman lowers her feet\ninto the cold, eyes shut,\ngreeting someone\nonly she can see.\n\nMy diya drifts left,\nthen right, then out of sight,\ncarrying a wish I didn’t say out loud\nin case the river already knew.",
+   "tag": "Nature",
+   "cols": [
+    "Nature",
+    "Reflections"
+   ],
+   "done": true,
+   "top": false,
+   "instant": false,
+   "work": 44,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s25",
+   "title": "Night Bus",
+   "agoH": 200.00075166666667,
+   "lines": "Streetlights pass like pages\nI read without turning.\nThe conductor sleeps standing,\none hand on the rail,\na man who trusts the road.\n\nSomebody’s phone plays a ghazal\nat a volume meant for one.\nWe all listen anyway.\nDhabas glow and vanish,\nsmall planets of tea and diesel.\n\nI lean my head on the glass\nand the glass leans back,\ncold, patient,\nthe only stranger\nwho doesn’t ask\nwhere I’m going.",
+   "tag": "Night",
+   "cols": [
+    "Night",
+    "Travel"
+   ],
+   "done": true,
+   "top": false,
+   "instant": false,
+   "work": 45,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s26",
+   "title": "Deodar Morning",
+   "agoH": 300.00075166666664,
+   "lines": "The deodars hold the fog\nlike a secret they are fond of.\n\nA crow clears its throat.\nSomewhere below, a kettle\nlearns the hill’s one rule:\neverything arrives slowly.\n\nI wear my father’s old muffler\nand stand until the sun\nfinds the last pine needle\nand lights it like a match.",
+   "tag": "Nature",
+   "cols": [
+    "Nature"
+   ],
+   "done": true,
+   "top": false,
+   "instant": false,
+   "work": 46,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s27",
+   "title": "Mango Season",
+   "agoH": 700.0007516666667,
+   "lines": "June puts a mango in every hand.\nThe whole lane smells of sunburn\nand sweet, forgiven things.\n\nJuice runs down to the elbow.\nNobody uses a plate.\nGrandfather says the best one\nis always the one you are eating.\n\nThe stones go onto the roof\nto dry, and by August\nthe terrace is a small orchard\nof things we meant to plant.",
+   "tag": "Nature",
+   "cols": [
+    "Nature"
+   ],
+   "done": true,
+   "top": false,
+   "instant": false,
+   "work": 47,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s28",
+   "title": "Kingfisher",
+   "agoH": 1100.0007516666667,
+   "lines": "One blue flash over the canal,\nthen the water closes\nlike a book on a pressed flower.\n\nI waited an hour for it.\nThe reeds nodded as if\nthey had seen everything\nand charged no fee.\n\nSome patience is only this:\nsitting still enough\nfor the world to forget\nyou are watching.",
+   "tag": "Nature",
+   "cols": [
+    "Nature"
+   ],
+   "done": true,
+   "top": false,
+   "instant": false,
+   "work": 48,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s29",
+   "title": "Sal Forest, June",
+   "agoH": 1600.0007516666667,
+   "lines": "Heat stands between the trees\nlike a tired guard.\nThe sal leaves rustle a rumour\nof rain, and everyone believes it.\n\nA peacock walks the path\nwith the calm of a man\nwho owns the only good coat.\n\nThen the first drop, fat as a coin,\nlands on my wrist,\nand the whole forest\nexhales my name.",
+   "tag": "Nature",
+   "cols": [
+    "Nature"
+   ],
+   "done": true,
+   "top": false,
+   "instant": false,
+   "work": 49,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s30",
+   "title": "Frost on the Fence",
+   "agoH": 2400.0007516666665,
+   "lines": "Morning has written\nin white on the wire fence,\na language the sun\nwill rub out by nine.\n\nThe cow breathes clouds.\nThe milkman’s cycle bell\nrings once, twice, a small\nhello to the cold.\n\nI hold my tea like a lantern\nand read the frost\nas long as it lasts,\nwhich is not long, which is why.",
+   "tag": "Nature",
+   "cols": [
+    "Nature"
+   ],
+   "done": true,
+   "top": false,
+   "instant": false,
+   "work": 50,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s31",
+   "title": "Pahadi Rain",
+   "agoH": 2.0007516666666665,
+   "lines": "Rain walks down the pahadi path\nin borrowed slippers,\nknocking on every tin roof\nto ask if we are home.",
+   "tag": "Nature",
+   "cols": [
+    "Nature"
+   ],
+   "done": false,
+   "top": false,
+   "instant": false,
+   "work": 51,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s32",
+   "title": "Lychee Orchard",
+   "agoH": 9.000751666666666,
+   "lines": "The orchard smells of sugar and heat\nand a bee works the same flower\nlike a clerk who loves his files\nand will not be hurried.",
+   "tag": "Nature",
+   "cols": [
+    "Nature"
+   ],
+   "done": false,
+   "top": false,
+   "instant": false,
+   "work": 52,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s33",
+   "title": "River Stones",
+   "agoH": 16.000751666666666,
+   "lines": "Stones in the Song river\nwear the water like a habit,\nsmooth from years of saying yes.",
+   "tag": "Nature",
+   "cols": [
+    "Nature"
+   ],
+   "done": false,
+   "top": false,
+   "instant": false,
+   "work": 53,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s34",
+   "title": "Winter Sparrow",
+   "agoH": 35.000751666666666,
+   "lines": "A sparrow in the courtyard,\nfluffed to twice its size,\nholds the whole cold morning\nin one small, stubborn chest.",
+   "tag": "Nature",
+   "cols": [
+    "Nature"
+   ],
+   "done": false,
+   "top": false,
+   "instant": false,
+   "work": 54,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s35",
+   "title": "Tulsi at Dawn",
+   "agoH": 52.000751666666666,
+   "lines": "The tulsi catches first light\nbefore the rest of the house,\nand the steel lota shines.",
+   "tag": "Nature",
+   "cols": [
+    "Nature"
+   ],
+   "done": false,
+   "top": false,
+   "instant": false,
+   "work": 55,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s36",
+   "title": "After the Storm",
+   "agoH": 80.00075166666667,
+   "lines": "Branches down on the road,\nthe sky rinsed and shy,\nand a boy stands guard\nover a fallen nest.",
+   "tag": "Nature",
+   "cols": [
+    "Nature"
+   ],
+   "done": false,
+   "top": false,
+   "instant": false,
+   "work": 56,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s37",
+   "title": "Harsil Apples",
+   "agoH": 130.00075166666667,
+   "lines": "Red apples on a green hill,\nthe valley wide as a breath\nI forgot to let out.\nThe orchard keeper nods,\nsays take two, the rest are for the birds.",
+   "tag": "Nature",
+   "cols": [
+    "Nature"
+   ],
+   "done": false,
+   "top": false,
+   "instant": false,
+   "work": 57,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s38",
+   "title": "Cloud Bridge",
+   "agoH": 210.00075166666667,
+   "lines": "The clouds cross the ridge\nin single file, politely,\nand the mountain pretends\nnot to be counting.",
+   "tag": "Nature",
+   "cols": [
+    "Nature"
+   ],
+   "done": false,
+   "top": false,
+   "instant": false,
+   "work": 58,
+   "finalId": null,
+   "blocks": []
+  },
+  {
+   "id": "s39",
+   "title": "Dry Leaves",
+   "agoH": 400.00075166666664,
+   "lines": "October sweeps the lane\nwith a broom of wind,\nand the leaves argue\nover where to lie down.",
+   "tag": "Nature",
+   "cols": [
+    "Nature"
+   ],
+   "done": false,
+   "top": false,
+   "instant": false,
+   "work": 59,
+   "finalId": null,
+   "blocks": []
+  }
+ ],
+ "drafts": [
+  {
+   "id": 1,
+   "work": 1,
+   "v": 1,
+   "title": "Monsoon",
+   "text": "Rain again\nthe roof is counting",
+   "agoH": 96.00075166666667
+  },
+  {
+   "id": 2,
+   "work": 1,
+   "v": 2,
+   "title": "Monsoon",
+   "text": "Rain again\nthe roof keeps count\nevery drop knows its name",
+   "agoH": 72.00075166666667
+  },
+  {
+   "id": 3,
+   "work": 1,
+   "v": 3,
+   "title": "Monsoon",
+   "text": "Rain again, the roof keeps count\nevery drop knows its name\nand falls anyway",
+   "agoH": 50.000751666666666
+  },
+  {
+   "id": 4,
+   "work": 1,
+   "v": 4,
+   "title": "Monsoon",
+   "text": "Every drop knows its name\nand falls anyway\nthe roof keeps count\nthe street forgives the rain",
+   "agoH": 26.000751666666666
+  },
+  {
+   "id": 5,
+   "work": 2,
+   "v": 1,
+   "title": "Chai Stall",
+   "text": "Steam curls from cracked cups,\nthe stall wakes before the city does.\nBhaiya slaps the dough twice,\nas if waking it too.\n\nA schoolboy counts his coins,\nthree times, the same eleven rupees.\nThe radio argues cricket\nwith nobody.\n\nGinger, smoke,\na little sugar on the bench,\nand the sun, late again,\nleaning in to warm its hands.",
+   "agoH": 5.000751666666667
+  },
+  {
+   "id": 6,
+   "work": 3,
+   "v": 1,
+   "title": "Untitled",
+   "text": "Tea, rain and a\nquiet street.\nThe kettle has said\neverything it knows.\n\nOn the balcony the chilli plant\nholds one red word\nit will not explain.\n\nA scooter passes,\nand the puddle\nrewrites the sky for a second,\nthen gives it back.\n\nI have nowhere to be.\nThe street agrees.",
+   "agoH": 28.000751666666666
+  },
+  {
+   "id": 101,
+   "work": 20,
+   "v": 1,
+   "title": "Moonlight on the River",
+   "text": "The moon spills on streams,",
+   "agoH": 529.2007516666666
+  },
+  {
+   "id": 102,
+   "work": 20,
+   "v": 2,
+   "title": "Moonlight on the River",
+   "text": "The moon spills on streams,\neach ripple keeps a light,",
+   "agoH": 266.2007516666667
+  },
+  {
+   "id": 103,
+   "work": 20,
+   "v": 3,
+   "title": "Moonlight on the River",
+   "text": "The moon spills on streams,\neach ripple keeps a light,\nI walk inside dreams.\n\nThe boatman has gone home.\nHis oars lean on the wall\nlike two tired thoughts.\n\nSomewhere a dog remembers\nit is supposed to bark,\nthen forgets again.\n\nI count the lamps on the far bank,\nlose count,\nand begin again with the moon.",
+   "agoH": 0.20075166666666666
+  },
+  {
+   "id": 104,
+   "work": 23,
+   "v": 1,
+   "title": "Rooftop Radio",
+   "text": "Old songs drift in",
+   "agoH": 285.00075166666664
+  },
+  {
+   "id": 105,
+   "work": 23,
+   "v": 2,
+   "title": "Rooftop Radio",
+   "text": "Old songs drift in with the washing,\nLata on the line between the bedsheets,\nher voice drying in the wind.\n\nMy mother hums the parts she knows\nand invents the rest,\nthe way she did with most things.\n\nPigeons applaud at the wrong moments.\nThe neighbour’s kite gets tangled\nin a love song from 1971\nand stays there, happily.\n\nBy evening the clothes are folded,\nthe radio is quiet,\nand the roof still smells of music.",
+   "agoH": 20.000751666666666
+  },
+  {
+   "id": 106,
+   "work": 24,
+   "v": 1,
+   "title": "Empty Terrace",
+   "text": "The evening sits",
+   "agoH": 1348.0007516666667
+  },
+  {
+   "id": 107,
+   "work": 24,
+   "v": 2,
+   "title": "Empty Terrace",
+   "text": "The evening sits\nnear the door",
+   "agoH": 1085.0007516666667
+  },
+  {
+   "id": 108,
+   "work": 24,
+   "v": 3,
+   "title": "Empty Terrace",
+   "text": "The evening sits\nwhere you sat",
+   "agoH": 822.0007516666667
+  },
+  {
+   "id": 109,
+   "work": 24,
+   "v": 4,
+   "title": "Empty Terrace",
+   "text": "The evening sits\nwhere you once sat,\nthe chair still warm",
+   "agoH": 559.0007516666667
+  },
+  {
+   "id": 110,
+   "work": 24,
+   "v": 5,
+   "title": "Empty Terrace",
+   "text": "The evening sits\nwhere you once sat,\nthe chair forgets",
+   "agoH": 296.00075166666664
+  },
+  {
+   "id": 111,
+   "work": 24,
+   "v": 6,
+   "title": "Empty Terrace",
+   "text": "The evening sits\nwhere you once sat,\nand the chair\nlearns to forget you slowly.\n\nYour slippers are still\npointing at the sunset,\nas if you only went in\nfor a glass of water.\n\nThe tulsi has grown\npast the rim of its pot.\nI water it the way you did,\na little extra on Sundays.\n\nThe light leaves the terrace\none tile at a time,\nand I let it go\nin the order you taught me.",
+   "agoH": 27.000751666666666
+  },
+  {
+   "id": 112,
+   "work": 25,
+   "v": 1,
+   "title": "Unsent",
+   "text": "I wrote your name,",
+   "agoH": 340.00075166666664
+  },
+  {
+   "id": 113,
+   "work": 25,
+   "v": 2,
+   "title": "Unsent",
+   "text": "I wrote your name,\nthen the rain did,\non the window, on the scooter seat,\non the back of my hand.\n\nI typed hello\nand watched it sit there,\nsmall and blinking,\na candle that couldn’t decide.\n\nThe phone grew warm.\nThe tea went cold.\nAt 1:14 I deleted the hello\nand kept the name,\nbecause the name\nwas never the problem.",
+   "agoH": 75.00075166666667
+  },
+  {
+   "id": 114,
+   "work": 32,
+   "v": 1,
+   "title": "Borrowed Sweater",
+   "text": "Your sweater still keeps\nthe shape of your shoulders.",
+   "agoH": 1729.0007516666667
+  },
+  {
+   "id": 115,
+   "work": 32,
+   "v": 2,
+   "title": "Borrowed Sweater",
+   "text": "Your sweater still keeps\nthe shape of your shoulders.\nI wear it to the window",
+   "agoH": 1466.0007516666667
+  },
+  {
+   "id": 116,
+   "work": 32,
+   "v": 3,
+   "title": "Borrowed Sweater",
+   "text": "Your sweater still keeps\nthe shape of your shoulders.\nI wear it to the window\nand let the evening fit.\n\nThe sleeves are too long,\nso my hands disappear\nthe way they used to\ninside yours at the cinema.\n\nIt smells less of you each week,\nmore of me, more of rain.\nI think that is how\nlove learns to stay:\n\nnot by holding on,\nbut by slowly\nbecoming\nthe one who wears it.",
+   "agoH": 1200.0007516666667
+  },
+  {
+   "id": 120,
+   "work": 34,
+   "v": 1,
+   "title": "Bus Stop, 7:40",
+   "text": "We never spoke,\njust shared the same rain",
+   "agoH": 3129.0007516666665
+  },
+  {
+   "id": 121,
+   "work": 34,
+   "v": 2,
+   "title": "Bus Stop, 7:40",
+   "text": "We never spoke,\njust shared the same rain\nand the same late bus,",
+   "agoH": 2866.0007516666665
+  },
+  {
+   "id": 122,
+   "work": 34,
+   "v": 3,
+   "title": "Bus Stop, 7:40",
+   "text": "We never spoke,\njust shared the same rain\nand the same late bus\nfor a whole monsoon.\n\nYou read with one earphone in.\nI counted the pages you turned,\nthe days you wore yellow,\nthe one time you smiled at your phone.\n\nIn September the route changed.\nThe shelter is still there,\nits roof still leaking\nin the same two places.\n\nSome mornings I stand\nunder the dry part\nand leave the other half\nfor you.",
+   "agoH": 2600.0007516666665
+  },
+  {
+   "id": 123,
+   "work": 35,
+   "v": 1,
+   "title": "Your Handwriting",
+   "text": "I found a list in your hand:\nmilk, bulbs, call amma.",
+   "agoH": 4929.0007516666665
+  },
+  {
+   "id": 124,
+   "work": 35,
+   "v": 2,
+   "title": "Your Handwriting",
+   "text": "I found a list in your hand:\nmilk, bulbs, call amma.\nI keep it in my wallet.",
+   "agoH": 4666.0007516666665
+  },
+  {
+   "id": 125,
+   "work": 35,
+   "v": 3,
+   "title": "Your Handwriting",
+   "text": "I found a list in your hand:\nmilk, bulbs, call amma.\nI keep it in my wallet\nbehind the photographs.\n\nYour a’s lean forward\nlike they are late for something.\nYour l’s never close.\nYou dotted nothing.\n\nI have read better poems,\nbut none that knew\nexactly what the house needed\nand who to ring on Sunday.\n\nSome nights I take it out\njust to read call amma\nin your voice,\nand I call mine.",
+   "agoH": 4400.0007516666665
+  },
+  {
+   "id": 126,
+   "work": 36,
+   "v": 1,
+   "title": "Two Cups",
+   "text": "One tea gone cold,",
+   "agoH": 605.0007516666667
+  },
+  {
+   "id": 127,
+   "work": 36,
+   "v": 2,
+   "title": "Two Cups",
+   "text": "One tea gone cold,\none still warm,\nthe table keeps the difference.\n\nYou always left a sip at the bottom,\n“for luck,” you said,\nand I always drank it,\nfor you.\n\nNow I make two cups out of habit,\nset yours by the window\nwhere the steam can see the street.\nBy noon it is cold as a coin.\n\nI drink it anyway.\nSome luck\nis meant to be finished.",
+   "agoH": 340.00075166666664
+  },
+  {
+   "id": 128,
+   "work": 37,
+   "v": 1,
+   "title": "The Sky",
+   "text": "We counted stars\nfrom different rooftops",
+   "agoH": 1729.0007516666667
+  },
+  {
+   "id": 129,
+   "work": 37,
+   "v": 2,
+   "title": "The Sky",
+   "text": "We counted the same stars\nfrom different rooftops,\nand called it near",
+   "agoH": 1466.0007516666667
+  },
+  {
+   "id": 130,
+   "work": 37,
+   "v": 3,
+   "title": "The Sky",
+   "text": "We counted the same stars\nfrom different rooftops,\nand called it closeness",
+   "agoH": 1203.0007516666667
+  },
+  {
+   "id": 131,
+   "work": 37,
+   "v": 4,
+   "title": "The Sky",
+   "text": "We counted the same stars\nfrom different rooftops,\nand called it closeness.\n\nYou in Pune, me in Dehradun,\na phone between us\nwarm as a cupped hand.\n\n“Do you see the bright one?”\n“Which?” “The one that’s blinking.”\nThey were all blinking.\nWe agreed anyway.\n\nSome nights, love is a planet\npretending to be a star,\nand two people\nchoosing the same wrong light\non purpose.",
+   "agoH": 936.0007516666667
+  },
+  {
+   "id": 132,
+   "work": 38,
+   "v": 1,
+   "title": "Unsent Letters",
+   "text": "Ink dries on a name",
+   "agoH": 2525.0007516666665
+  },
+  {
+   "id": 133,
+   "work": 38,
+   "v": 2,
+   "title": "Unsent Letters",
+   "text": "Ink dries on a name\nI never posted.\nThere are eleven of them now,\nin the shoebox under the bed,\neach one braver than the last\nand each one still here.\n\nIn March I wrote about mangoes.\nIn June, the rain.\nIn October I only wrote\n“are you well?”\nand filled the page with the question.\n\nSomeday I will find a post box\nhonest enough to hold them.\nUntil then they wait, like I do,\nfolded in half,\nalmost sent.",
+   "agoH": 2260.0007516666665
+  },
+  {
+   "id": 134,
+   "work": 39,
+   "v": 1,
+   "title": "Monsoon Hours",
+   "text": "Your umbrella",
+   "agoH": 4775.0007516666665
+  },
+  {
+   "id": 135,
+   "work": 39,
+   "v": 2,
+   "title": "Monsoon Hours",
+   "text": "Your umbrella,\nmy wet shoulder",
+   "agoH": 4512.0007516666665
+  },
+  {
+   "id": 136,
+   "work": 39,
+   "v": 3,
+   "title": "Monsoon Hours",
+   "text": "Your umbrella, my shoulder",
+   "agoH": 4249.0007516666665
+  },
+  {
+   "id": 137,
+   "work": 39,
+   "v": 4,
+   "title": "Monsoon Hours",
+   "text": "Your umbrella, my shoulder,\nthe street half dry",
+   "agoH": 3986.0007516666665
+  },
+  {
+   "id": 138,
+   "work": 39,
+   "v": 5,
+   "title": "Monsoon Hours",
+   "text": "Your umbrella, my shoulder,\nthe street between us",
+   "agoH": 3723.0007516666665
+  },
+  {
+   "id": 139,
+   "work": 39,
+   "v": 6,
+   "title": "Monsoon Hours",
+   "text": "Your umbrella, my shoulder,\nthe whole street shared",
+   "agoH": 3460.0007516666665
+  },
+  {
+   "id": 140,
+   "work": 39,
+   "v": 7,
+   "title": "Monsoon Hours",
+   "text": "Your umbrella, my shoulder,\nthe whole street shared.\nWater climbed the steps of the sweet shop\nand we climbed with it,\nlaughing, ruined, eighteen.\n\nThe jalebis went soft in their paper.\nYour dupatta wrote my name\nin blue dye on my sleeve.\nBuses passed like slow whales.\nNobody was going anywhere,\nso we didn’t either.\n\nYears later the stain is gone,\nthe shop sells phones now,\nbut every July\nthe sky opens like a door\nand I am standing in it,\nhalf dry.",
+   "agoH": 3190.0007516666665
+  },
+  {
+   "id": 141,
+   "work": 40,
+   "v": 1,
+   "title": "Winter Pockets",
+   "text": "Cold hands",
+   "agoH": 4961.0007516666665
+  },
+  {
+   "id": 142,
+   "work": 40,
+   "v": 2,
+   "title": "Winter Pockets",
+   "text": "Cold hands\nfinding pockets",
+   "agoH": 4698.0007516666665
+  },
+  {
+   "id": 143,
+   "work": 40,
+   "v": 3,
+   "title": "Winter Pockets",
+   "text": "Cold hands finding\nyour pockets",
+   "agoH": 4435.0007516666665
+  },
+  {
+   "id": 144,
+   "work": 40,
+   "v": 4,
+   "title": "Winter Pockets",
+   "text": "Cold hands finding\nthe warm",
+   "agoH": 4172.0007516666665
+  },
+  {
+   "id": 145,
+   "work": 40,
+   "v": 5,
+   "title": "Winter Pockets",
+   "text": "Cold hands finding\nthe warm in you",
+   "agoH": 3909.0007516666665
+  },
+  {
+   "id": 146,
+   "work": 40,
+   "v": 6,
+   "title": "Winter Pockets",
+   "text": "Cold hands finding\nthe warm in yours.\nDecember in the hills,\nour breath walking ahead of us\nlike two small ghosts\nwho knew the way.\n\nYou kept a pebble in your pocket,\nsmooth as a promise,\nand pressed it into my palm\nwhenever I went quiet.\n\nI still have it.\nIt still goes warm\nif I hold it long enough,\nwhich is the only proof I need\nthat some things\nremember us back.",
+   "agoH": 3640.0007516666665
+  },
+  {
+   "id": 147,
+   "work": 41,
+   "v": 1,
+   "title": "3 a.m. Kitchen",
+   "text": "The fridge hums a hymn",
+   "agoH": 533.0007516666667
+  },
+  {
+   "id": 148,
+   "work": 41,
+   "v": 2,
+   "title": "3 a.m. Kitchen",
+   "text": "The fridge hums a hymn\nonly the sleepless know,",
+   "agoH": 270.00075166666664
+  },
+  {
+   "id": 149,
+   "work": 41,
+   "v": 3,
+   "title": "3 a.m. Kitchen",
+   "text": "The fridge hums a hymn\nonly the sleepless know,\nand I hum back.\n\nThe steel tumblers stand in a row\nlike a choir that forgot the words.\nI make toast I won’t eat.\nA moth discovers the bulb\nand believes in it completely.\n\nOutside, the watchman’s stick\ntaps the gate, once,\nasking if anyone is awake.\n\nYes, says the kettle.\nYes, I say.",
+   "agoH": 4.000751666666667
+  },
+  {
+   "id": 150,
+   "work": 42,
+   "v": 1,
+   "title": "Grandmother’s Tin",
+   "text": "Buttons, a ration card,",
+   "agoH": 575.0007516666667
+  },
+  {
+   "id": 151,
+   "work": 42,
+   "v": 2,
+   "title": "Grandmother’s Tin",
+   "text": "Buttons, a ration card,\nher whole life",
+   "agoH": 312.00075166666664
+  },
+  {
+   "id": 152,
+   "work": 42,
+   "v": 3,
+   "title": "Grandmother’s Tin",
+   "text": "Buttons, a ration card,\nher whole life\nunder one lid.\n\nA safety pin bent into a heart.\nTwo bangles, one cracked,\nthe cracked one more worn.\nA photograph of a man\nI am told was my grandfather,\nhis moustache doing most of the smiling.\n\nA recipe for gajar halwa\nwith no quantities,\nonly “enough” and “till it feels right.”\n\nI shut the tin\nand the room smells of cardamom,\nwhich is how she always\nended an argument.",
+   "agoH": 46.000751666666666
+  },
+  {
+   "id": 153,
+   "work": 43,
+   "v": 1,
+   "title": "Mirror, Monday",
+   "text": "I practised being brave",
+   "agoH": 325.00075166666664
+  },
+  {
+   "id": 154,
+   "work": 43,
+   "v": 2,
+   "title": "Mirror, Monday",
+   "text": "I practised being brave\nand the glass believed me.\nShoulders back. Chin up.\nA smile with almost all its teeth.\n\n“You can do this,”\nI told the girl with my face,\nand she nodded too fast,\nthe way I do\nwhen I mean maybe.\n\nThen the bus horn,\nthe bag, the keys,\nand the mirror kept\nthe braver one\nfor later.",
+   "agoH": 60.000751666666666
+  },
+  {
+   "id": 155,
+   "work": 44,
+   "v": 1,
+   "title": "Ganga at Dusk",
+   "text": "Diyas loosen from our hands",
+   "agoH": 415.00075166666664
+  },
+  {
+   "id": 156,
+   "work": 44,
+   "v": 2,
+   "title": "Ganga at Dusk",
+   "text": "Diyas loosen from our hands\nand become the river’s,\na hundred small fires\nlearning to swim.\n\nThe bells on the ghats ring\nas if the sky\nmight forget to come down.\nA boy sells marigolds\nby the kilo and the prayer.\n\nAn old woman lowers her feet\ninto the cold, eyes shut,\ngreeting someone\nonly she can see.\n\nMy diya drifts left,\nthen right, then out of sight,\ncarrying a wish I didn’t say out loud\nin case the river already knew.",
+   "agoH": 150.00075166666667
+  },
+  {
+   "id": 157,
+   "work": 45,
+   "v": 1,
+   "title": "Night Bus",
+   "text": "Streetlights pass like pages",
+   "agoH": 465.00075166666664
+  },
+  {
+   "id": 158,
+   "work": 45,
+   "v": 2,
+   "title": "Night Bus",
+   "text": "Streetlights pass like pages\nI read without turning.\nThe conductor sleeps standing,\none hand on the rail,\na man who trusts the road.\n\nSomebody’s phone plays a ghazal\nat a volume meant for one.\nWe all listen anyway.\nDhabas glow and vanish,\nsmall planets of tea and diesel.\n\nI lean my head on the glass\nand the glass leans back,\ncold, patient,\nthe only stranger\nwho doesn’t ask\nwhere I’m going.",
+   "agoH": 200.00075166666667
+  },
+  {
+   "id": 159,
+   "work": 46,
+   "v": 1,
+   "title": "Deodar Morning",
+   "text": "The deodars hold the fog\nlike a secret they are fond of.\n\nA crow clears its throat.",
+   "agoH": 829.0007516666667
+  },
+  {
+   "id": 160,
+   "work": 46,
+   "v": 2,
+   "title": "Deodar Morning",
+   "text": "The deodars hold the fog\nlike a secret they are fond of.\n\nA crow clears its throat.\nSomewhere below, a kettle\nlearns the hill’s one rule:\neverything arrives slowly.\n",
+   "agoH": 566.0007516666667
+  },
+  {
+   "id": 161,
+   "work": 46,
+   "v": 3,
+   "title": "Deodar Morning",
+   "text": "The deodars hold the fog\nlike a secret they are fond of.\n\nA crow clears its throat.\nSomewhere below, a kettle\nlearns the hill’s one rule:\neverything arrives slowly.\n\nI wear my father’s old muffler\nand stand until the sun\nfinds the last pine needle\nand lights it like a match.",
+   "agoH": 300.00075166666664
+  },
+  {
+   "id": 162,
+   "work": 47,
+   "v": 1,
+   "title": "Mango Season",
+   "text": "June puts a mango in every hand.\nThe whole lane smells of sunburn\nand sweet, forgiven things.\n\nJuice runs down to the elbow.",
+   "agoH": 1229.0007516666667
+  },
+  {
+   "id": 163,
+   "work": 47,
+   "v": 2,
+   "title": "Mango Season",
+   "text": "June puts a mango in every hand.\nThe whole lane smells of sunburn\nand sweet, forgiven things.\n\nJuice runs down to the elbow.\nNobody uses a plate.\nGrandfather says the best one\nis always the one you are eating.\n",
+   "agoH": 966.0007516666667
+  },
+  {
+   "id": 164,
+   "work": 47,
+   "v": 3,
+   "title": "Mango Season",
+   "text": "June puts a mango in every hand.\nThe whole lane smells of sunburn\nand sweet, forgiven things.\n\nJuice runs down to the elbow.\nNobody uses a plate.\nGrandfather says the best one\nis always the one you are eating.\n\nThe stones go onto the roof\nto dry, and by August\nthe terrace is a small orchard\nof things we meant to plant.",
+   "agoH": 700.0007516666667
+  },
+  {
+   "id": 165,
+   "work": 48,
+   "v": 1,
+   "title": "Kingfisher",
+   "text": "One blue flash over the canal,\nthen the water closes\nlike a book on a pressed flower.\n\nI waited an hour for it.",
+   "agoH": 1629.0007516666667
+  },
+  {
+   "id": 166,
+   "work": 48,
+   "v": 2,
+   "title": "Kingfisher",
+   "text": "One blue flash over the canal,\nthen the water closes\nlike a book on a pressed flower.\n\nI waited an hour for it.\nThe reeds nodded as if\nthey had seen everything\nand charged no fee.\n",
+   "agoH": 1366.0007516666667
+  },
+  {
+   "id": 167,
+   "work": 48,
+   "v": 3,
+   "title": "Kingfisher",
+   "text": "One blue flash over the canal,\nthen the water closes\nlike a book on a pressed flower.\n\nI waited an hour for it.\nThe reeds nodded as if\nthey had seen everything\nand charged no fee.\n\nSome patience is only this:\nsitting still enough\nfor the world to forget\nyou are watching.",
+   "agoH": 1100.0007516666667
+  },
+  {
+   "id": 168,
+   "work": 49,
+   "v": 1,
+   "title": "Sal Forest, June",
+   "text": "Heat stands between the trees\nlike a tired guard.\nThe sal leaves rustle a rumour\nof rain, and everyone believes it.\n",
+   "agoH": 2129.0007516666665
+  },
+  {
+   "id": 169,
+   "work": 49,
+   "v": 2,
+   "title": "Sal Forest, June",
+   "text": "Heat stands between the trees\nlike a tired guard.\nThe sal leaves rustle a rumour\nof rain, and everyone believes it.\n\nA peacock walks the path\nwith the calm of a man\nwho owns the only good coat.\n",
+   "agoH": 1866.0007516666667
+  },
+  {
+   "id": 170,
+   "work": 49,
+   "v": 3,
+   "title": "Sal Forest, June",
+   "text": "Heat stands between the trees\nlike a tired guard.\nThe sal leaves rustle a rumour\nof rain, and everyone believes it.\n\nA peacock walks the path\nwith the calm of a man\nwho owns the only good coat.\n\nThen the first drop, fat as a coin,\nlands on my wrist,\nand the whole forest\nexhales my name.",
+   "agoH": 1600.0007516666667
+  },
+  {
+   "id": 171,
+   "work": 50,
+   "v": 1,
+   "title": "Frost on the Fence",
+   "text": "Morning has written\nin white on the wire fence,\na language the sun\nwill rub out by nine.\n",
+   "agoH": 2929.0007516666665
+  },
+  {
+   "id": 172,
+   "work": 50,
+   "v": 2,
+   "title": "Frost on the Fence",
+   "text": "Morning has written\nin white on the wire fence,\na language the sun\nwill rub out by nine.\n\nThe cow breathes clouds.\nThe milkman’s cycle bell\nrings once, twice, a small\nhello to the cold.\n",
+   "agoH": 2666.0007516666665
+  },
+  {
+   "id": 173,
+   "work": 50,
+   "v": 3,
+   "title": "Frost on the Fence",
+   "text": "Morning has written\nin white on the wire fence,\na language the sun\nwill rub out by nine.\n\nThe cow breathes clouds.\nThe milkman’s cycle bell\nrings once, twice, a small\nhello to the cold.\n\nI hold my tea like a lantern\nand read the frost\nas long as it lasts,\nwhich is not long, which is why.",
+   "agoH": 2400.0007516666665
+  },
+  {
+   "id": 174,
+   "work": 51,
+   "v": 1,
+   "title": "Pahadi Rain",
+   "text": "Rain walks down the pahadi path\nin borrowed slippers,",
+   "agoH": 531.0007516666667
+  },
+  {
+   "id": 175,
+   "work": 51,
+   "v": 2,
+   "title": "Pahadi Rain",
+   "text": "Rain walks down the pahadi path\nin borrowed slippers,\nknocking on every tin roof",
+   "agoH": 268.00075166666664
+  },
+  {
+   "id": 176,
+   "work": 51,
+   "v": 3,
+   "title": "Pahadi Rain",
+   "text": "Rain walks down the pahadi path\nin borrowed slippers,\nknocking on every tin roof\nto ask if we are home.",
+   "agoH": 2.0007516666666665
+  },
+  {
+   "id": 177,
+   "work": 52,
+   "v": 1,
+   "title": "Lychee Orchard",
+   "text": "The orchard smells of sugar and heat\nand a bee works the same flower",
+   "agoH": 538.0007516666667
+  },
+  {
+   "id": 178,
+   "work": 52,
+   "v": 2,
+   "title": "Lychee Orchard",
+   "text": "The orchard smells of sugar and heat\nand a bee works the same flower\nlike a clerk who loves his files",
+   "agoH": 275.00075166666664
+  },
+  {
+   "id": 179,
+   "work": 52,
+   "v": 3,
+   "title": "Lychee Orchard",
+   "text": "The orchard smells of sugar and heat\nand a bee works the same flower\nlike a clerk who loves his files\nand will not be hurried.",
+   "agoH": 9.000751666666666
+  },
+  {
+   "id": 180,
+   "work": 53,
+   "v": 1,
+   "title": "River Stones",
+   "text": "Stones in the Song river",
+   "agoH": 545.0007516666667
+  },
+  {
+   "id": 181,
+   "work": 53,
+   "v": 2,
+   "title": "River Stones",
+   "text": "Stones in the Song river\nwear the water like a habit,",
+   "agoH": 282.00075166666664
+  },
+  {
+   "id": 182,
+   "work": 53,
+   "v": 3,
+   "title": "River Stones",
+   "text": "Stones in the Song river\nwear the water like a habit,\nsmooth from years of saying yes.",
+   "agoH": 16.000751666666666
+  },
+  {
+   "id": 183,
+   "work": 54,
+   "v": 1,
+   "title": "Winter Sparrow",
+   "text": "A sparrow in the courtyard,\nfluffed to twice its size,",
+   "agoH": 564.0007516666667
+  },
+  {
+   "id": 184,
+   "work": 54,
+   "v": 2,
+   "title": "Winter Sparrow",
+   "text": "A sparrow in the courtyard,\nfluffed to twice its size,\nholds the whole cold morning",
+   "agoH": 301.00075166666664
+  },
+  {
+   "id": 185,
+   "work": 54,
+   "v": 3,
+   "title": "Winter Sparrow",
+   "text": "A sparrow in the courtyard,\nfluffed to twice its size,\nholds the whole cold morning\nin one small, stubborn chest.",
+   "agoH": 35.000751666666666
+  },
+  {
+   "id": 186,
+   "work": 55,
+   "v": 1,
+   "title": "Tulsi at Dawn",
+   "text": "The tulsi catches first light",
+   "agoH": 581.0007516666667
+  },
+  {
+   "id": 187,
+   "work": 55,
+   "v": 2,
+   "title": "Tulsi at Dawn",
+   "text": "The tulsi catches first light\nbefore the rest of the house,",
+   "agoH": 318.00075166666664
+  },
+  {
+   "id": 188,
+   "work": 55,
+   "v": 3,
+   "title": "Tulsi at Dawn",
+   "text": "The tulsi catches first light\nbefore the rest of the house,\nand the steel lota shines.",
+   "agoH": 52.000751666666666
+  },
+  {
+   "id": 189,
+   "work": 56,
+   "v": 1,
+   "title": "After the Storm",
+   "text": "Branches down on the road,\nthe sky rinsed and shy,",
+   "agoH": 609.0007516666667
+  },
+  {
+   "id": 190,
+   "work": 56,
+   "v": 2,
+   "title": "After the Storm",
+   "text": "Branches down on the road,\nthe sky rinsed and shy,\nand a boy stands guard",
+   "agoH": 346.00075166666664
+  },
+  {
+   "id": 191,
+   "work": 56,
+   "v": 3,
+   "title": "After the Storm",
+   "text": "Branches down on the road,\nthe sky rinsed and shy,\nand a boy stands guard\nover a fallen nest.",
+   "agoH": 80.00075166666667
+  },
+  {
+   "id": 192,
+   "work": 57,
+   "v": 1,
+   "title": "Harsil Apples",
+   "text": "Red apples on a green hill,\nthe valley wide as a breath",
+   "agoH": 659.0007516666667
+  },
+  {
+   "id": 193,
+   "work": 57,
+   "v": 2,
+   "title": "Harsil Apples",
+   "text": "Red apples on a green hill,\nthe valley wide as a breath\nI forgot to let out.\nThe orchard keeper nods,",
+   "agoH": 396.00075166666664
+  },
+  {
+   "id": 194,
+   "work": 57,
+   "v": 3,
+   "title": "Harsil Apples",
+   "text": "Red apples on a green hill,\nthe valley wide as a breath\nI forgot to let out.\nThe orchard keeper nods,\nsays take two, the rest are for the birds.",
+   "agoH": 130.00075166666667
+  },
+  {
+   "id": 195,
+   "work": 58,
+   "v": 1,
+   "title": "Cloud Bridge",
+   "text": "The clouds cross the ridge\nin single file, politely,",
+   "agoH": 739.0007516666667
+  },
+  {
+   "id": 196,
+   "work": 58,
+   "v": 2,
+   "title": "Cloud Bridge",
+   "text": "The clouds cross the ridge\nin single file, politely,\nand the mountain pretends",
+   "agoH": 476.00075166666664
+  },
+  {
+   "id": 197,
+   "work": 58,
+   "v": 3,
+   "title": "Cloud Bridge",
+   "text": "The clouds cross the ridge\nin single file, politely,\nand the mountain pretends\nnot to be counting.",
+   "agoH": 210.00075166666667
+  },
+  {
+   "id": 198,
+   "work": 59,
+   "v": 1,
+   "title": "Dry Leaves",
+   "text": "October sweeps the lane\nwith a broom of wind,",
+   "agoH": 929.0007516666667
+  },
+  {
+   "id": 199,
+   "work": 59,
+   "v": 2,
+   "title": "Dry Leaves",
+   "text": "October sweeps the lane\nwith a broom of wind,\nand the leaves argue",
+   "agoH": 666.0007516666667
+  },
+  {
+   "id": 200,
+   "work": 59,
+   "v": 3,
+   "title": "Dry Leaves",
+   "text": "October sweeps the lane\nwith a broom of wind,\nand the leaves argue\nover where to lie down.",
+   "agoH": 400.00075166666664
+  },
+  {
+   "id": 201,
+   "work": 33,
+   "v": 1,
+   "title": "Second Cup",
+   "text": "You always made two cups",
+   "agoH": 2039.492628888889
+  },
+  {
+   "id": 202,
+   "work": 33,
+   "v": 2,
+   "title": "Second Cup",
+   "text": "You always made two cups,\neven when I left early.",
+   "agoH": 2014.2092955555556
+  },
+  {
+   "id": 203,
+   "work": 33,
+   "v": 3,
+   "title": "Second Cup",
+   "text": "You always made two cups,\neven on the days I left early.\nOne went cold on the sill.",
+   "agoH": 1988.9259622222223
+  },
+  {
+   "id": 204,
+   "work": 33,
+   "v": 4,
+   "title": "Second Cup",
+   "text": "You always made two cups,\neven on the days I left early.\nOne cooled on the sill\nlike a promise.\n\nI used to laugh at it.",
+   "agoH": 1966.6426288888888
+  },
+  {
+   "id": 205,
+   "work": 33,
+   "v": 5,
+   "title": "Second Cup",
+   "text": "You always made two cups,\neven on the days I left early.\nOne cooled on the sill\nlike a promise kept anyway.\n\nI used to laugh at it,\nthe little waste of it.\n\nNow I understand.\nIt was never about the tea.",
+   "agoH": 1942.3592955555555
+  },
+  {
+   "id": 206,
+   "work": 33,
+   "v": 6,
+   "title": "Second Cup",
+   "text": "You always made two cups,\neven on the days I left early.\nOne cooled on the sill\nlike a promise kept anyway.\n\nI used to laugh at it,\nthe little waste of it,\nsugar sinking to the bottom\nof a cup no one would drink.\n\nNow I understand.\nIt was never about the tea.\nIt was a chair pulled out,\na light left on in the hall.",
+   "agoH": 1917.0759622222222
+  },
+  {
+   "id": 207,
+   "work": 33,
+   "v": 7,
+   "title": "Second Cup",
+   "text": "You always made two cups,\neven on the days I left early.\nOne cooled on the sill\nlike a promise kept anyway.\n\nI used to laugh at it,\nthe little waste of it,\nsugar sinking to the bottom\nof a cup no one would drink.\n\nNow I understand.\nIt was never about the tea.\nIt was a chair pulled out,\na light left on in the hall,\n\nthe way you said\nI am expecting you\nwithout once\nsaying it out loud.",
+   "agoH": 1894.3259622222222
+  }
+ ],
+ "collections": [
+  "All",
+  "Instant",
+  "Notebook",
+  "Love",
+  "Night",
+  "Nature",
+  "Reflections",
+  "Memories",
+  "Travel"
+ ],
+ "colMeta": {
+  "Love": {
+   "d": "For the ones who stayed, and the ones who didn’t.",
+   "t": 5,
+   "art": "rose"
+  },
+  "Night": {
+   "d": "What arrives after everyone sleeps.",
+   "t": 0,
+   "art": "moon"
+  },
+  "Nature": {
+   "d": "Rain, rivers and first light.",
+   "t": 4,
+   "art": "leaf"
+  },
+  "Reflections": {
+   "d": "Small days, looked at slowly.",
+   "t": 2,
+   "art": "ripple"
+  },
+  "Memories": {
+   "d": "Rooftops, radios and old tins.",
+   "t": 3,
+   "art": "letter"
+  },
+  "Travel": {
+   "d": "Platforms, windows, strangers.",
+   "t": 6,
+   "art": "mountain"
+  }
+ },
+ "tones": [
+  [
+   "#2E3B55",
+   "#F6EEDD",
+   "#E6CB8E"
+  ],
+  [
+   "#76513E",
+   "#FFFDF9",
+   "#E9CF98"
+  ],
+  [
+   "#9A6B4B",
+   "#FFFDF9",
+   "#F3DDB0"
+  ],
+  [
+   "#D9C3A5",
+   "#3A2A20",
+   "#8C6A45"
+  ],
+  [
+   "#3F6B4F",
+   "#F5EFE2",
+   "#E3CF95"
+  ],
+  [
+   "#8C3B45",
+   "#FFF7F2",
+   "#EBC9A0"
+  ],
+  [
+   "#9C4A33",
+   "#FFF8F0",
+   "#F0D29C"
+  ]
+ ],
+ "prof": {
+  "author": "Ambika Bisht",
+  "sign": null,
+  "wmText": "",
+  "logo": null
+ }
+}

@@ -1,0 +1,1486 @@
+{
+ "posts": [
+  {
+   "id": "rain",
+   "sc": "rain",
+   "pot": 0,
+   "i": "AM",
+   "n": "Aarav Mehta",
+   "loc": "Doha",
+   "title": "Rain on Tin",
+   "lines": [
+    "Rain writes slowly on the tin roof,",
+    "a letter to the dust below.",
+    "Whatever the sky could not say,",
+    "it says in small, bright knocks.",
+    "",
+    "I lie awake and read it all,",
+    "each line a little different,",
+    "each full stop a drop that stays",
+    "a moment, then lets go."
+   ],
+   "likes": 661,
+   "cm": 48,
+   "read": "1.2K",
+   "cap": "Rain on Tin, likhi ek jaagti baarish ki raat mein.",
+   "tags": "#Doha #Rain #Monsoon",
+   "time": "2 HOURS AGO",
+   "cms": [
+    {
+     "i": "NR",
+     "n": "Naina Rao",
+     "t": "The tin roof line stayed with me all evening.",
+     "ago": "1h",
+     "likes": 12
+    },
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "“Small, bright knocks” is such a good image.",
+     "ago": "1h",
+     "likes": 8
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Aise hi likhte raho. Last stanza is lovely.",
+     "ago": "45m",
+     "likes": 5
+    },
+    {
+     "i": "MP",
+     "n": "Meera P",
+     "t": "Read this twice, then listened to it.",
+     "ago": "20m",
+     "likes": 2
+    }
+   ],
+   "g": "Nature"
+  },
+  {
+   "id": "boats",
+   "sc": "boats",
+   "pot": 1,
+   "i": "NR",
+   "n": "Naina Rao",
+   "loc": "Mumbai",
+   "title": "Paper Boats",
+   "lines": [
+    "We folded the monsoon into small white boats",
+    "and let the gutters carry our names.",
+    "Some sank by the second lamppost.",
+    "",
+    "One, the one with your handwriting,",
+    "is still sailing somewhere",
+    "past the end of the street."
+   ],
+   "likes": 1400,
+   "cm": 86,
+   "read": "3.4K",
+   "cap": "Poem of the Day: bachpan ki kaagaz ki kashtiyan.",
+   "tags": "#PaperBoats #Monsoon #Memory",
+   "time": "TODAY",
+   "cms": [
+    {
+     "i": "AM",
+     "n": "Aarav M",
+     "t": "The lamppost line. Wow.",
+     "ago": "3h",
+     "likes": 21
+    },
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Mujhe apna bachpan yaad aa gaya.",
+     "ago": "2h",
+     "likes": 14
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Still sailing somewhere… beautiful.",
+     "ago": "1h",
+     "likes": 9
+    }
+   ],
+   "g": "Emotion"
+  },
+  {
+   "id": "tea",
+   "sc": "p_tea",
+   "pot": 0,
+   "i": "me",
+   "n": "Ambika Bisht",
+   "loc": "Dehradun",
+   "title": "Tea at Dusk",
+   "lines": [
+    "The kettle hums its small blue song,",
+    "the hills go soft behind the glass.",
+    "I hold the cup with both my hands",
+    "and let the evening slowly pass.",
+    "",
+    "Somewhere a bell, then only rain.",
+    "The tea goes cold. I do not mind."
+   ],
+   "likes": 42,
+   "cm": 6,
+   "read": "800",
+   "cap": "Tea at Dusk, likhi pahaadon ki ek shaam mein.",
+   "tags": "#Tea #Dusk #Hills",
+   "time": "1 DAY AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Nature"
+  },
+  {
+   "id": "street",
+   "sc": "p_street",
+   "pot": 0,
+   "i": "me",
+   "n": "Ambika Bisht",
+   "loc": "Dehradun",
+   "title": "Quiet Street",
+   "lines": [
+    "After the last bus the street exhales.",
+    "A lamp keeps counting wet leaves.",
+    "No one is coming,",
+    "and that is its own company.",
+    "",
+    "I walk home slowly,",
+    "so the silence can keep up."
+   ],
+   "likes": 38,
+   "cm": 4,
+   "read": "800",
+   "cap": "Quiet Street, raat ki ek sunsaan gali.",
+   "tags": "#Night #Street",
+   "time": "3 DAYS AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Emotion"
+  },
+  {
+   "id": "lull",
+   "sc": "p_lull",
+   "pot": 0,
+   "i": "AM",
+   "n": "Aarav Mehta",
+   "loc": "Doha",
+   "title": "Tin Lullaby",
+   "lines": [
+    "Tonight the roof is humming low,",
+    "a lullaby with no one’s name.",
+    "Each drop a note, each note a door",
+    "that opens on the same old rain.",
+    "",
+    "Sleep, it says, the sky is only",
+    "practising how to let go."
+   ],
+   "likes": 310,
+   "cm": 19,
+   "read": "800",
+   "cap": "Tin Lullaby, tin ki chhat ki loree.",
+   "tags": "#Rain #Lullaby",
+   "time": "1 WEEK AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Emotion"
+  },
+  {
+   "id": "train",
+   "sc": "p_train",
+   "pot": 0,
+   "i": "AM",
+   "n": "Aarav Mehta",
+   "loc": "Doha",
+   "title": "Night Train",
+   "lines": [
+    "The night train carries small lights",
+    "through towns that never learn my name.",
+    "I count the stations by the rain",
+    "on the window, not the signs.",
+    "",
+    "Somewhere ahead, a platform waits,",
+    "unaware that it is home."
+   ],
+   "likes": 275,
+   "cm": 14,
+   "read": "800",
+   "cap": "Night Train, ek lambi raat ka safar.",
+   "tags": "#Train #Night",
+   "time": "2 WEEKS AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Emotion"
+  },
+  {
+   "id": "pave",
+   "sc": "p_pave",
+   "pot": 0,
+   "i": "NR",
+   "n": "Naina Rao",
+   "loc": "Mumbai",
+   "title": "Wet Pavement",
+   "lines": [
+    "The pavement keeps the sky in pieces,",
+    "a puddle for every cloud.",
+    "I step across them one by one,",
+    "careful, as if they could break.",
+    "",
+    "Maybe they can. Maybe that’s why",
+    "rain is so gentle with us."
+   ],
+   "likes": 520,
+   "cm": 33,
+   "read": "800",
+   "cap": "Wet Pavement, geeli sadak par chalte hue.",
+   "tags": "#Rain #Pavement",
+   "time": "4 DAYS AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Nature"
+  },
+  {
+   "id": "names",
+   "sc": "p_names",
+   "pot": 0,
+   "i": "NR",
+   "n": "Naina Rao",
+   "loc": "Mumbai",
+   "title": "Small Names",
+   "lines": [
+    "I wrote your name on a paper boat",
+    "in the blue ink of a school pen.",
+    "It floated twice around the puddle",
+    "and then it simply went.",
+    "",
+    "Some names are made to sail away.",
+    "Some stay, folded small, in the hand."
+   ],
+   "likes": 610,
+   "cm": 41,
+   "read": "800",
+   "cap": "Small Names, kaagaz ki kashti par likha naam.",
+   "tags": "#PaperBoats #Names",
+   "time": "1 WEEK AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Love"
+  },
+  {
+   "id": "twowin",
+   "sc": "p_twowin",
+   "pot": 0,
+   "i": "ZK",
+   "n": "Zoya Khan",
+   "loc": "Srinagar",
+   "title": "Two Windows",
+   "lines": [
+    "Your window faces east, mine west,",
+    "so we split the day between us.",
+    "You keep the mornings warm for me,",
+    "I fold the evenings, send them back.",
+    "",
+    "Somewhere in the middle, noon:",
+    "the only hour we both are awake to it."
+   ],
+   "likes": 1180,
+   "cm": 64,
+   "read": "800",
+   "cap": "Long distance, ek din ko do hisson mein baant kar.",
+   "tags": "#Love #Distance",
+   "time": "3 HOURS AGO",
+   "cms": [
+    {
+     "i": "MP",
+     "n": "Meera P",
+     "t": "The noon line. I had to put my phone down.",
+     "ago": "2h",
+     "likes": 31
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Folding the evenings is so tender.",
+     "ago": "1h",
+     "likes": 12
+    }
+   ],
+   "g": "Love"
+  },
+  {
+   "id": "halfsong",
+   "sc": "p_halfsong",
+   "pot": 0,
+   "i": "KB",
+   "n": "Kabir Sethi",
+   "loc": "Jaipur",
+   "title": "Half a Song",
+   "lines": [
+    "You hummed half a song on the stairs",
+    "and left the rest for me to find.",
+    "I have been finishing it for years,",
+    "one wrong note at a time.",
+    "",
+    "Tonight the radio played the ending.",
+    "I turned it off. I wasn’t ready."
+   ],
+   "likes": 940,
+   "cm": 52,
+   "read": "800",
+   "cap": "Kuch gaane kabhi poore nahi hone chahiye.",
+   "tags": "#Love #Music #Memory",
+   "time": "5 HOURS AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "“I wasn’t ready.” Oof.",
+     "ago": "4h",
+     "likes": 27
+    },
+    {
+     "i": "NR",
+     "n": "Naina Rao",
+     "t": "This is the one I’ll remember today.",
+     "ago": "3h",
+     "likes": 9
+    }
+   ],
+   "g": "Love"
+  },
+  {
+   "id": "salt",
+   "sc": "p_salt",
+   "pot": 0,
+   "i": "MP",
+   "n": "Meera Pillai",
+   "loc": "Kochi",
+   "title": "Salt",
+   "lines": [
+    "You taste of the sea when you come home,",
+    "salt on your collar, sun in your hair.",
+    "I never ask where the boat went,",
+    "only how long you can stay.",
+    "",
+    "The tide knows our schedule by heart.",
+    "It leaves, and leaves the shore its shape."
+   ],
+   "likes": 720,
+   "cm": 38,
+   "read": "800",
+   "cap": "For the fishermen’s families of Fort Kochi.",
+   "tags": "#Love #Sea #Kochi",
+   "time": "8 HOURS AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Love"
+  },
+  {
+   "id": "frost",
+   "sc": "p_frost",
+   "pot": 0,
+   "i": "ZK",
+   "n": "Zoya Khan",
+   "loc": "Srinagar",
+   "title": "First Frost",
+   "lines": [
+    "The lake forgot to move last night.",
+    "By morning it was glass,",
+    "and the boatmen stood at the edge",
+    "like men who’ve lost a word.",
+    "",
+    "A heron walked across the sky",
+    "reflected underneath its feet."
+   ],
+   "likes": 860,
+   "cm": 41,
+   "read": "800",
+   "cap": "Dal jheel ki pehli thand.",
+   "tags": "#Winter #Dal #Nature",
+   "time": "YESTERDAY",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Nature"
+  },
+  {
+   "id": "neem",
+   "sc": "p_neem",
+   "pot": 0,
+   "i": "KB",
+   "n": "Kabir Sethi",
+   "loc": "Jaipur",
+   "title": "Neem Shade",
+   "lines": [
+    "At noon the neem lowers its voice",
+    "and the whole lane comes to sit.",
+    "A goat, two cyclists, an old man",
+    "who hasn’t finished his story since 1984.",
+    "",
+    "The leaves keep count of all of us",
+    "and drop one when we leave."
+   ],
+   "likes": 505,
+   "cm": 22,
+   "read": "800",
+   "cap": "Garmi ki dopahar, ek neem ka ped.",
+   "tags": "#Summer #Neem #Jaipur",
+   "time": "YESTERDAY",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Nature"
+  },
+  {
+   "id": "unsaid",
+   "sc": "p_unsaid",
+   "pot": 0,
+   "i": "MP",
+   "n": "Meera Pillai",
+   "loc": "Kochi",
+   "title": "Things I Didn’t Say",
+   "lines": [
+    "I folded the words into my sleeve",
+    "the way you fold a ticket",
+    "you know you will not use.",
+    "",
+    "At the station you waved twice.",
+    "I waved once.",
+    "The train did the rest of the talking."
+   ],
+   "likes": 1320,
+   "cm": 77,
+   "read": "800",
+   "cap": "Jo kehna tha, woh train ne keh diya.",
+   "tags": "#Goodbye #Emotion",
+   "time": "2 DAYS AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Emotion"
+  },
+  {
+   "id": "brave",
+   "sc": "p_brave",
+   "pot": 0,
+   "i": "ZK",
+   "n": "Zoya Khan",
+   "loc": "Srinagar",
+   "title": "Ordinary Brave",
+   "lines": [
+    "Some days brave is a loud thing,",
+    "a door slammed, a mountain climbed.",
+    "Today it was getting up,",
+    "making tea,",
+    "answering the phone on the second ring.",
+    "",
+    "Nobody clapped.",
+    "The tea was very good."
+   ],
+   "likes": 2100,
+   "cm": 118,
+   "read": "800",
+   "cap": "For anyone having a heavy week.",
+   "tags": "#Healing #Emotion",
+   "time": "3 DAYS AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Emotion"
+  },
+  {
+   "id": "fog",
+   "sc": "p_fog",
+   "pot": 0,
+   "i": "me",
+   "n": "Ambika Bisht",
+   "loc": "Dehradun",
+   "title": "Morning Fog",
+   "lines": [
+    "The valley wakes up under wool,",
+    "the clock tower missing its top.",
+    "I walk to the bakery by memory,",
+    "counting the steps the fog forgot."
+   ],
+   "likes": 64,
+   "cm": 7,
+   "read": "800",
+   "cap": "Dehradun ki subah, dhundh mein lipti.",
+   "tags": "#Fog #Morning",
+   "time": "2 DAYS AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Nature"
+  },
+  {
+   "id": "litchi",
+   "sc": "p_litchi",
+   "pot": 0,
+   "i": "me",
+   "n": "Ambika Bisht",
+   "loc": "Dehradun",
+   "title": "Litchi Summer",
+   "lines": [
+    "Grandfather peeled litchis with his thumb,",
+    "one for me, one for the squirrel.",
+    "The orchard is flats now.",
+    "I still split my sweetness in two."
+   ],
+   "likes": 88,
+   "cm": 9,
+   "read": "800",
+   "cap": "Nana ji ka baagh, aur woh garmiyan.",
+   "tags": "#Summer #Memory",
+   "time": "4 DAYS AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Love"
+  },
+  {
+   "id": "library",
+   "sc": "p_library",
+   "pot": 0,
+   "i": "me",
+   "n": "Ambika Bisht",
+   "loc": "Dehradun",
+   "title": "Old Library",
+   "lines": [
+    "The librarian dusts the same shelf",
+    "she dusted when I was nine.",
+    "Some books have not been borrowed since.",
+    "Neither, she says, has she."
+   ],
+   "likes": 51,
+   "cm": 5,
+   "read": "800",
+   "cap": "Purani library, purani dost.",
+   "tags": "#Books #Quiet",
+   "time": "1 WEEK AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Emotion"
+  },
+  {
+   "id": "pencil",
+   "sc": "p_pencil",
+   "pot": 0,
+   "i": "me",
+   "n": "Ambika Bisht",
+   "loc": "Dehradun",
+   "title": "In Pencil",
+   "lines": [
+    "I write to you in pencil",
+    "so the words can change their mind.",
+    "Every Sunday I erase a line",
+    "and the letter gets lighter."
+   ],
+   "likes": 97,
+   "cm": 12,
+   "read": "800",
+   "cap": "Kuch khat kabhi bheje nahi jaate.",
+   "tags": "#Letters #Love",
+   "time": "2 WEEKS AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Love"
+  },
+  {
+   "id": "desert",
+   "sc": "p_desert",
+   "pot": 0,
+   "i": "AM",
+   "n": "Aarav Mehta",
+   "loc": "Doha",
+   "title": "Desert Rain",
+   "lines": [
+    "Once a year the sky remembers us.",
+    "Children run out barefoot,",
+    "the old men stand very still,",
+    "as if rain were a guest who might leave."
+   ],
+   "likes": 430,
+   "cm": 26,
+   "read": "800",
+   "cap": "Doha mein baarish, saal mein ek baar.",
+   "tags": "#Doha #Rain",
+   "time": "3 DAYS AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Nature"
+  },
+  {
+   "id": "corniche",
+   "sc": "p_corniche",
+   "pot": 0,
+   "i": "AM",
+   "n": "Aarav Mehta",
+   "loc": "Doha",
+   "title": "Corniche, 2 a.m.",
+   "lines": [
+    "The sea is pretending to sleep.",
+    "A taxi waits with its light on.",
+    "I am the only one walking,",
+    "and the waves keep my pace."
+   ],
+   "likes": 388,
+   "cm": 21,
+   "read": "800",
+   "cap": "Raat ke do baje, samundar ke saath.",
+   "tags": "#Night #Sea",
+   "time": "5 DAYS AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Emotion"
+  },
+  {
+   "id": "calls",
+   "sc": "p_calls",
+   "pot": 0,
+   "i": "AM",
+   "n": "Aarav Mehta",
+   "loc": "Doha",
+   "title": "Calls Home",
+   "lines": [
+    "Every Friday my mother asks",
+    "if I am eating properly.",
+    "I say yes. She says good.",
+    "Neither of us is talking about food."
+   ],
+   "likes": 902,
+   "cm": 64,
+   "read": "800",
+   "cap": "Har Friday, ghar ka phone.",
+   "tags": "#Home #Mother",
+   "time": "1 WEEK AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Love"
+  },
+  {
+   "id": "local",
+   "sc": "p_local",
+   "pot": 0,
+   "i": "NR",
+   "n": "Naina Rao",
+   "loc": "Mumbai",
+   "title": "Local Train",
+   "lines": [
+    "Eight-forty fast, a thousand shoulders,",
+    "one rhythm, nobody’s name.",
+    "A stranger holds my bag for me",
+    "and gives it back at Dadar."
+   ],
+   "likes": 1120,
+   "cm": 58,
+   "read": "800",
+   "cap": "Mumbai local, roz ka chhota sa jaadu.",
+   "tags": "#Mumbai #Local",
+   "time": "2 DAYS AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Emotion"
+  },
+  {
+   "id": "seaface",
+   "sc": "p_seaface",
+   "pot": 0,
+   "i": "NR",
+   "n": "Naina Rao",
+   "loc": "Mumbai",
+   "title": "Sea Face",
+   "lines": [
+    "The sea at Worli doesn’t care",
+    "about our deadlines or our rent.",
+    "It comes, it goes, it comes again,",
+    "as if teaching something slowly."
+   ],
+   "likes": 760,
+   "cm": 33,
+   "read": "800",
+   "cap": "Worli Sea Face, shaam ko.",
+   "tags": "#Sea #Mumbai",
+   "time": "4 DAYS AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Nature"
+  },
+  {
+   "id": "cutting",
+   "sc": "p_cutting",
+   "pot": 0,
+   "i": "NR",
+   "n": "Naina Rao",
+   "loc": "Mumbai",
+   "title": "Cutting Chai",
+   "lines": [
+    "Half a glass, full of opinions.",
+    "The chaiwala knows my order",
+    "better than my friends know me.",
+    "Two sugars. Never one."
+   ],
+   "likes": 840,
+   "cm": 47,
+   "read": "800",
+   "cap": "Cutting chai aur ek dost.",
+   "tags": "#Chai #Mumbai",
+   "time": "1 WEEK AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Love"
+  },
+  {
+   "id": "kites",
+   "sc": "p_kites",
+   "pot": 0,
+   "i": "KB",
+   "n": "Kabir Sethi",
+   "loc": "Jaipur",
+   "title": "Kite Day",
+   "lines": [
+    "On Sankranti the sky is crowded",
+    "with everybody’s small ambitions.",
+    "Mine got cut by the neighbour’s boy.",
+    "I cheered. It flew so far."
+   ],
+   "likes": 610,
+   "cm": 29,
+   "read": "800",
+   "cap": "Sankranti ki chhat.",
+   "tags": "#Kites #Jaipur",
+   "time": "3 DAYS AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Emotion"
+  },
+  {
+   "id": "stepwell",
+   "sc": "p_stepwell",
+   "pot": 0,
+   "i": "KB",
+   "n": "Kabir Sethi",
+   "loc": "Jaipur",
+   "title": "Stepwell",
+   "lines": [
+    "Ninety steps down to the water,",
+    "ninety steps of cooler air.",
+    "My grandmother counted them each morning.",
+    "I count them now, for her."
+   ],
+   "likes": 720,
+   "cm": 36,
+   "read": "800",
+   "cap": "Baori ki seedhiyan.",
+   "tags": "#Stepwell #Memory",
+   "time": "5 DAYS AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Emotion"
+  },
+  {
+   "id": "radio",
+   "sc": "p_radio",
+   "pot": 0,
+   "i": "KB",
+   "n": "Kabir Sethi",
+   "loc": "Jaipur",
+   "title": "Transistor",
+   "lines": [
+    "My father’s radio still works",
+    "if you hold it at an angle,",
+    "the way he held his opinions:",
+    "firmly, slightly tilted."
+   ],
+   "likes": 530,
+   "cm": 24,
+   "read": "800",
+   "cap": "Papa ka transistor.",
+   "tags": "#Radio #Father",
+   "time": "1 WEEK AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Love"
+  },
+  {
+   "id": "bluecity",
+   "sc": "p_bluecity",
+   "pot": 0,
+   "i": "KB",
+   "n": "Kabir Sethi",
+   "loc": "Jaipur",
+   "title": "Blue City",
+   "lines": [
+    "Every wall here is a different blue,",
+    "as if the town kept trying",
+    "to remember the colour of the sky",
+    "and never quite agreeing."
+   ],
+   "likes": 480,
+   "cm": 19,
+   "read": "800",
+   "cap": "Neela shehar.",
+   "tags": "#Blue #Travel",
+   "time": "2 WEEKS AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Nature"
+  },
+  {
+   "id": "nets",
+   "sc": "p_nets",
+   "pot": 0,
+   "i": "MP",
+   "n": "Meera Pillai",
+   "loc": "Kochi",
+   "title": "Chinese Nets",
+   "lines": [
+    "The nets bow to the backwater",
+    "four times an hour, like prayer.",
+    "The catch is small.",
+    "The bowing is the point."
+   ],
+   "likes": 650,
+   "cm": 28,
+   "read": "800",
+   "cap": "Fort Kochi ke jaal.",
+   "tags": "#Kochi #Sea",
+   "time": "2 DAYS AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Nature"
+  },
+  {
+   "id": "firstrain",
+   "sc": "p_firstrain",
+   "pot": 0,
+   "i": "MP",
+   "n": "Meera Pillai",
+   "loc": "Kochi",
+   "title": "First Rain, Kochi",
+   "lines": [
+    "The first rain smells of rust and jasmine.",
+    "Every umbrella in the house",
+    "is suddenly missing.",
+    "We get wet on purpose."
+   ],
+   "likes": 890,
+   "cm": 44,
+   "read": "800",
+   "cap": "Pehli baarish.",
+   "tags": "#Monsoon #Kochi",
+   "time": "4 DAYS AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Nature"
+  },
+  {
+   "id": "amma",
+   "sc": "p_amma",
+   "pot": 0,
+   "i": "MP",
+   "n": "Meera Pillai",
+   "loc": "Kochi",
+   "title": "Amma’s Kitchen",
+   "lines": [
+    "Mustard seeds, then curry leaves,",
+    "then a sound like small applause.",
+    "I have her recipe on paper.",
+    "I don’t have the applause."
+   ],
+   "likes": 1010,
+   "cm": 66,
+   "read": "800",
+   "cap": "Amma ki rasoi.",
+   "tags": "#Home #Food",
+   "time": "1 WEEK AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Love"
+  },
+  {
+   "id": "nosong",
+   "sc": "p_nosong",
+   "pot": 0,
+   "i": "MP",
+   "n": "Meera Pillai",
+   "loc": "Kochi",
+   "title": "No Song",
+   "lines": [
+    "The boat came back without the song",
+    "my father always sang at the turn.",
+    "Everyone was safe.",
+    "We still listened for it."
+   ],
+   "likes": 770,
+   "cm": 41,
+   "read": "800",
+   "cap": "Woh gaana jo laut kar nahi aaya.",
+   "tags": "#Sea #Father",
+   "time": "2 WEEKS AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Emotion"
+  },
+  {
+   "id": "kangri",
+   "sc": "p_kangri",
+   "pot": 0,
+   "i": "ZK",
+   "n": "Zoya Khan",
+   "loc": "Srinagar",
+   "title": "Kangri",
+   "lines": [
+    "Under the pheran, a little fire",
+    "my grandmother carried everywhere,",
+    "warming her hands, her tea, her stories,",
+    "and somehow, all of us."
+   ],
+   "likes": 940,
+   "cm": 52,
+   "read": "800",
+   "cap": "Nani ki kangri.",
+   "tags": "#Kashmir #Winter",
+   "time": "2 DAYS AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Love"
+  },
+  {
+   "id": "shikara",
+   "sc": "p_shikara",
+   "pot": 0,
+   "i": "ZK",
+   "n": "Zoya Khan",
+   "loc": "Srinagar",
+   "title": "Shikara",
+   "lines": [
+    "The shikara man sells flowers",
+    "to tourists and to the lake.",
+    "The tourists keep them for a day.",
+    "The lake keeps everything."
+   ],
+   "likes": 820,
+   "cm": 37,
+   "read": "800",
+   "cap": "Dal par phoolon wali shikara.",
+   "tags": "#Dal #Srinagar",
+   "time": "5 DAYS AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Nature"
+  },
+  {
+   "id": "chinar",
+   "sc": "p_chinar",
+   "pot": 0,
+   "i": "ZK",
+   "n": "Zoya Khan",
+   "loc": "Srinagar",
+   "title": "Chinar",
+   "lines": [
+    "In autumn the chinar burns",
+    "without making any smoke.",
+    "We sit beneath it anyway,",
+    "warming ourselves on the colour."
+   ],
+   "likes": 1260,
+   "cm": 71,
+   "read": "800",
+   "cap": "Chinar ka mausam.",
+   "tags": "#Autumn #Chinar",
+   "time": "1 WEEK AGO",
+   "cms": [
+    {
+     "i": "ZK",
+     "n": "Zoya K",
+     "t": "Beautiful lines.",
+     "ago": "1h",
+     "likes": 3
+    },
+    {
+     "i": "KB",
+     "n": "Kabir S",
+     "t": "Read this twice.",
+     "ago": "40m",
+     "likes": 2
+    }
+   ],
+   "g": "Nature"
+  }
+ ],
+ "feed": [
+  "rain",
+  "twowin",
+  "boats",
+  "frost",
+  "halfsong",
+  "pave",
+  "unsaid",
+  "lull",
+  "salt",
+  "neem",
+  "names",
+  "brave",
+  "train"
+ ],
+ "avc": {
+  "AM": [
+   "#F4A261",
+   "#E76F51"
+  ],
+  "NR": [
+   "#7B9CFF",
+   "#9A6BD6"
+  ],
+  "ZK": [
+   "#F28B9B",
+   "#C06C84"
+  ],
+  "KB": [
+   "#F2C14E",
+   "#E07A5F"
+  ],
+  "MP": [
+   "#4FB3A9",
+   "#2C7A91"
+  ],
+  "A": [
+   "#D38CD6",
+   "#6FA8DC"
+  ],
+  "me": [
+   "#D38CD6",
+   "#6FA8DC"
+  ]
+ }
+}
